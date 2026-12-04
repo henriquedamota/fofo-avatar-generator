@@ -63,6 +63,51 @@ Every render below came from its spec's compiled prompt, unedited. Each folder i
 | <img src="examples/mascots/stripe-penny/render.webp" width="130" alt="Penny"><br>Penny · payments | <img src="examples/mascots/slack-huddle/render.webp" width="130" alt="Huddle"><br>Huddle · team chat | <img src="examples/mascots/linear-vector/render.webp" width="130" alt="Vector"><br>Vector · issues | <img src="examples/mascots/hubspot-sprocket/render.webp" width="130" alt="Sprocket"><br>Sprocket · CRM | <img src="examples/mascots/canva-doodle/render.webp" width="130" alt="Doodle"><br>Doodle · design |
 | <img src="examples/mascots/spotify-groove/render.webp" width="130" alt="Groove"><br>Groove · music | <img src="examples/mascots/figma-patch/render.webp" width="130" alt="Patch"><br>Patch · design tool | <img src="examples/mascots/shopify-bagel/render.webp" width="130" alt="Bagel"><br>Bagel · commerce | <img src="examples/mascots/airbnb-hosty/render.webp" width="130" alt="Hosty"><br>Hosty · stays | <img src="examples/mascots/notion-inkwell/render.webp" width="130" alt="Inkwell"><br>Inkwell · notes |
 
+## Demos
+
+### 1. From brief to mascot
+
+This is a real session with the [skill](skills/generate-mascot/SKILL.md), and it starts from one line: *"Make a mascot for my plant-watering app."*
+
+**The interview.** The skill asks three questions in a single round:
+
+| Question | Answer |
+| --- | --- |
+| What is it for? | A plant-care app that reminds you to water. It lives on the app icon, push notifications and onboarding. |
+| What should it feel like, and what could it be? | Calm, caring, a little funny. Surprise me. |
+| What are the visual rules? | Fresh green and warm terracotta. Handmade materials, nothing realistic. |
+
+**Three directions.** They differ in subject and material, not only in color. Each preview below is the animated SVG that `make` writes in about a second, before any image is generated.
+
+| <img src="examples/mascots/demo-brief-drop/idle.svg" width="150" alt="Gota, a gel water drop with a sprout"> | <img src="examples/mascots/demo-brief-pot/idle.svg" width="150" alt="Vasinho, a clay terracotta pot"> | <img src="examples/mascots/demo-brief-frog/idle.svg" width="150" alt="Chuvisco, a felt frog with an umbrella"> |
+| :-: | :-: | :-: |
+| **Gota** · gel water drop with a sprout.<br><sub>Literal and friendly, but water drops are everywhere.</sub> | **Vasinho** · clay terracotta pot. ✅ **Recommended**<br><sub>It *is* the product, the terracotta is the brand accent, and the leaves still read at icon size.</sub> | **Chuvisco** · felt frog with an umbrella.<br><sub>The most charming, but it needs a story to make sense.</sub> |
+
+**The result.** The skill writes the [spec](gallery/demo/demo-brief-pot.json), runs `make` and draws the render with the assistant's own image tool:
+
+<p>
+  <img src="examples/mascots/demo-brief-pot/render.webp" width="260" alt="Vasinho, final 3D render: a clay terracotta pot with leaves, a scarf and a little blue heart">
+  <img src="examples/mascots/demo-brief-pot/happy.svg" width="120" alt="Vasinho happy">
+  <img src="examples/mascots/demo-brief-pot/wave.svg" width="120" alt="Vasinho waving">
+  <img src="examples/mascots/demo-brief-pot/celebrate.svg" width="120" alt="Vasinho celebrating">
+</p>
+
+### 2. Same fox, three materials
+
+These three specs are identical except for one field, `material`. The vector previews look almost the same, but the material sets the genre of the image prompt, so the renders end up as three different kinds of toy.
+
+| <img src="examples/mascots/demo-fox-knit/render.webp" width="220" alt="Crochet fox"> | <img src="examples/mascots/demo-fox-tin/render.webp" width="220" alt="Tin wind-up fox"> | <img src="examples/mascots/demo-fox-vinyl/render.webp" width="220" alt="Vinyl art-toy fox"> |
+| :-: | :-: | :-: |
+| `"material": "knit"`<br><sub>handmade crochet amigurumi</sub> | `"material": "tin"`<br><sub>vintage tin wind-up toy</sub> | `"material": "vinyl"`<br><sub>glossy designer art toy</sub> |
+
+### 3. Archetypes, not copies
+
+Fofo will happily make *an* owl for a language app. It will not make *someone's* owl. These specs pick colors, materials and props that steer away from well-known mascots on purpose, and every compiled prompt ends with "not a copy of any existing mascot, brand character or movie toy".
+
+| <img src="examples/mascots/demo-arch-owl/render.webp" width="170" alt="Lumi, a plum felt owl with headphones"> | <img src="examples/mascots/demo-arch-bee/render.webp" width="170" alt="Zum, a clay bumblebee holding a chart"> | <img src="examples/mascots/demo-arch-cloud/render.webp" width="170" alt="Nuvi, a velvet cloud with a backpack"> | <img src="examples/mascots/demo-arch-duck/render.webp" width="170" alt="Bug, a rubber duck with glasses and a magnifier"> |
+| :-: | :-: | :-: | :-: |
+| **Lumi** · language app<br><sub>plum felt owl, headphones to listen and repeat</sub> | **Zum** · to-do app<br><sub>clay bumblebee proud of today's chart</sub> | **Nuvi** · file storage<br><sub>velvet cloud carrying your things in a backpack</sub> | **Bug** · debugging tool<br><sub>the rubber duck you explain your code to, with a magnifier</sub> |
+
 ## Quick start
 
 ### With an AI assistant (recommended)
@@ -160,7 +205,7 @@ The [brand book](brand/brand-book.html) covers the shared principles, the read o
 src/            spec, validator, path geometry, renderer, animator, prompt compiler (zero runtime deps)
 src/catalog/    subjects, gadgets, materials, patterns
 scripts/        make.ts, check-catalog.ts, catalog-doc.ts, build-site.ts
-gallery/        specs: showcase/, moodboard/, saas/, starters/
+gallery/        specs: showcase/, moodboard/, demo/, saas/, starters/
 examples/       mascots/<id>/ with render, animated states, prompt and sheet
 skills/         generate-mascot skill (interview → directions → spec → make → image)
 brand/          brand book and moodboard

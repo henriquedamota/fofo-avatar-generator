@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumi</title>
+<style>
+:root{--bg:#f4f2f7;--ink:#221c2a;--muted:#6c6477;--card:#fff;--line:#e2dde9}
+@media (prefers-color-scheme:dark){:root{--bg:#15121a;--ink:#f2eef7;--muted:#a59db0;--card:#1e1a25;--line:#322b3c}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif;padding:24px max(16px,env(safe-area-inset-left))}
+h1{font-size:28px;margin:0 0 4px}p{color:var(--muted);margin:0 0 20px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+figure img{display:block;width:100%;aspect-ratio:1}figcaption{padding:6px 10px;font-size:13px;color:var(--muted)}
+.hero{max-width:420px;margin-bottom:16px}
+pre{white-space:pre-wrap;word-break:break-word;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:12.5px}
+</style></head><body>
+<h1>Lumi</h1><p>A plum felt owl for a language-learning app who listens closely and repeats new words with you.</p>
+<figure class="hero"><img src="render.webp" alt="Rendered Lumi"><figcaption>render</figcaption></figure><div class="grid"><figure><img src="idle.svg" alt="Lumi, idle"><figcaption>idle</figcaption></figure><figure><img src="happy.svg" alt="Lumi, happy"><figcaption>happy</figcaption></figure><figure><img src="wave.svg" alt="Lumi, wave"><figcaption>wave</figcaption></figure><figure><img src="think.svg" alt="Lumi, thinking"><figcaption>thinking</figcaption></figure><figure><img src="celebrate.svg" alt="Lumi, celebrate"><figcaption>celebrate</figcaption></figure><figure><img src="preview.svg" alt="Lumi, static"><figcaption>static</figcaption></figure></div>
+<h2>Image prompt</h2><pre>A high-end 3D render of an original cute character named &quot;Lumi&quot;: a handmade needle-felted wool figure, soft matte fibres, craft-shop charm. The character is a round fluffy owl with two little ear tufts, big round eye patches and a scalloped light chest, reimagined as a soft, chunky, rounded toy with simplified forms, made of needle-felted wool with a fine fuzzy halo, in slate grey (#7a4fa0), with details in honey gold (#f5c542). Its tiny face sits directly on the body, no separate face panel. It has one bead eye and one winking eye drawn as an upward arc, a tiny, thin, centered smile, and soft blush on the cheeks. The face is small and simple, with no eyebrows, no nose and no teeth. It has two soft rounded little wings instead of arms and two tiny feet. It wears oversized over-ear headphones in honey gold (#f5c542) with midnight violet (#2b2d42) accents, and a chunky knitted scarf wrapped around where a neck would be, one end hanging in front in amber (#ff8f6b). It waves happily with one wing raised. Personality: A plum felt owl for a language-learning app who listens closely and repeats new words with you. Scene: a soft, clean studio backdrop in ivory white (#f1ebf7), seamless, with a soft contact shadow. Lighting and camera: large soft key light from the upper left, gentle fill, subtle ambient occlusion, shallow depth of field; one character, centered, full body, front three-quarter view, eye level, square 1:1 frame with comfortable margin. Make it charming and original, not a copy of any existing mascot, brand character or movie toy. No text, no letters, no logos, no symbols or emblems, no watermark.
+
+Avoid: text, letters, logo, watermark, signature, realistic human, realistic animal anatomy, eyebrows, teeth, fingers, long neck, thin limbs, flat 2D, outline cartoon, multiple characters, cropped, scary, creepy, horror
+</pre>
+<h2>Spec</h2><pre>{
+  &quot;version&quot;: 2,
+  &quot;id&quot;: &quot;demo-arch-owl&quot;,
+  &quot;name&quot;: &quot;Lumi&quot;,
+  &quot;brief&quot;: &quot;A plum felt owl for a language-learning app who listens closely and repeats new words with you.&quot;,
+  &quot;subject&quot;: {
+    &quot;kind&quot;: &quot;owl&quot;
+  },
+  &quot;material&quot;: &quot;felt&quot;,
+  &quot;colors&quot;: {
+    &quot;body&quot;: &quot;#7a4fa0&quot;,
+    &quot;accent&quot;: &quot;#f5c542&quot;
+  },
+  &quot;face&quot;: {
+    &quot;style&quot;: &quot;open&quot;,
+    &quot;eyes&quot;: &quot;wink&quot;,
+    &quot;mouth&quot;: &quot;smile&quot;,
+    &quot;blush&quot;: true
+  },
+  &quot;limbs&quot;: &quot;wings&quot;,
+  &quot;gadgets&quot;: [
+    {
+      &quot;kind&quot;: &quot;headphones&quot;,
+      &quot;color&quot;: &quot;#f5c542&quot;,
+      &quot;accent&quot;: &quot;#2b2d42&quot;
+    },
+    {
+      &quot;kind&quot;: &quot;scarf&quot;,
+      &quot;color&quot;: &quot;#ff8f6b&quot;
+    }
+  ],
+  &quot;pose&quot;: &quot;wave&quot;,
+  &quot;scene&quot;: {
+    &quot;background&quot;: &quot;#f1ebf7&quot;
+  }
+}</pre>
+</body></html>

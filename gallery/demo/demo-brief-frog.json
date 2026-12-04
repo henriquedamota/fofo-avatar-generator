@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "id": "demo-brief-frog",
+  "name": "Chuvisco",
+  "brief": "A calm felt frog who loves rainy days and holds a small umbrella over your plants until they are watered.",
+  "subject": {
+    "kind": "frog"
+  },
+  "material": "felt",
+  "colors": {
+    "body": "#6dbb63",
+    "accent": "#c96f45"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "calm",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "stubby",
+  "gadgets": [
+    {
+      "kind": "umbrella",
+      "color": "#c96f45",
+      "accent": "#f2d39b"
+    }
+  ],
+  "pose": "rest",
+  "scene": {
+    "background": "#e8f3f8"
+  }
+}

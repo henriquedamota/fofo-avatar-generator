@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "id": "demo-arch-cloud",
+  "name": "Nuvi",
+  "brief": "A soft velvet cloud for a file-storage app who carries your things safely in a little backpack.",
+  "subject": {
+    "kind": "cloud"
+  },
+  "material": "velvet",
+  "colors": {
+    "body": "#dfe9ff",
+    "accent": "#4f6bed"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "big",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "backpack",
+      "color": "#4f6bed",
+      "accent": "#f5c542"
+    }
+  ],
+  "pose": "rest",
+  "scene": {
+    "background": "#2b2d5a",
+    "glow": "#8fa8ff"
+  }
+}

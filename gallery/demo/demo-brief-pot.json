@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "id": "demo-brief-pot",
+  "name": "Vasinho",
+  "brief": "A cheerful terracotta pot that looks after every plant in your home, carries a tiny watering heart and celebrates each new leaf.",
+  "subject": {
+    "kind": "plant-pot"
+  },
+  "material": "clay",
+  "colors": {
+    "body": "#c96f45",
+    "accent": "#5bb86b"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "big",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "stubby",
+  "gadgets": [
+    {
+      "kind": "scarf",
+      "color": "#f2d39b"
+    },
+    {
+      "kind": "heart",
+      "color": "#7cc3f0"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#f4efe6"
+  }
+}
