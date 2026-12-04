@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "id": "showcase-tin-robot",
+  "name": "Corda",
+  "brief": "A vintage wind-up tin robot from a grandparent's toy box, clicking along, eager to fix anything.",
+  "subject": {
+    "kind": "wind-up-robot"
+  },
+  "material": "tin",
+  "colors": {
+    "body": "#c8102e",
+    "accent": "#f5c542"
+  },
+  "face": {
+    "style": "screen",
+    "panel": "#1d1d24",
+    "eyes": "pixel",
+    "mouth": "open",
+    "blush": false
+  },
+  "limbs": "stubby",
+  "gadgets": [
+    {
+      "kind": "wrench",
+      "color": "#b8bcc2"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#f4ead8",
+    "glow": "#ffd166"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "id": "showcase-purifier",
+  "name": "Brisa",
+  "brief": "A calm little air purifier who breathes out fresh air and grows a sprout when the room is clean.",
+  "subject": {
+    "kind": "air-purifier"
+  },
+  "material": "porcelain",
+  "colors": {
+    "body": "#e9f1f7",
+    "accent": "#7cc3f0"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "calm",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "sprout",
+      "color": "#3fae5a"
+    }
+  ],
+  "pose": "rest",
+  "scene": {
+    "background": "#e6f4f1",
+    "glow": "#a8e6cf"
+  }
+}

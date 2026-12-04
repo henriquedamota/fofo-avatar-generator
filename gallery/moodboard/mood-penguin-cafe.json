@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "id": "mood-penguin-cafe",
+  "name": "Pingo",
+  "brief": "A felted penguin barista who warms your hands with a cocoa on cold mornings.",
+  "subject": {
+    "kind": "penguin"
+  },
+  "material": "felt",
+  "colors": {
+    "body": "#2b3a55",
+    "accent": "#fbf6ee"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "calm",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "stubby",
+  "gadgets": [
+    {
+      "kind": "scarf",
+      "color": "#e5483b",
+      "accent": "#fbf6ee"
+    },
+    {
+      "kind": "mug",
+      "color": "#f5c542",
+      "accent": "#7a4b2a"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#e8eef6"
+  }
+}

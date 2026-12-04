@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "id": "shopify-bagel",
+  "name": "Bagel",
+  "brief": "A tiny entrepreneur who gets genuinely excited about every first sale.",
+  "subject": {
+    "kind": "pear"
+  },
+  "material": "clay",
+  "colors": {
+    "body": "#95bf47"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "big",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "stubby",
+  "gadgets": [
+    {
+      "kind": "apron",
+      "color": "#f4efe6",
+      "accent": "#5e8e3e"
+    },
+    {
+      "kind": "bag",
+      "color": "#5e8e3e",
+      "accent": "#f4efe6"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#f6f7ee"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "id": "starter-sprout",
+  "name": "Sprout",
+  "subject": {
+    "kind": "mochi"
+  },
+  "material": "felt",
+  "colors": {
+    "body": "#8fd3a6"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "bead",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "sprout",
+      "color": "#3fae5a"
+    }
+  ],
+  "pose": "rest",
+  "scene": {
+    "background": "#eef8f0"
+  }
+}

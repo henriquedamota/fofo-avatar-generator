@@ -1,0 +1,374 @@
+<title>Fofo Brand Book</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:ital,wght@0,400;0,600;0,800;1,400&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+  /* Layout: a toy-catalogue book — a shelf-strip hero, a masonry moodboard, then numbered chapters on a 1100px column. */
+  :root {
+    --ground: #f3f1f6; --paper: #fdfcff; --ink: #221c2a; --muted: #6c6477; --line: #e2dde9;
+    --plum: #5b3fd6; --ember: #e8892c; --mint: #2f9e74; --shadow: rgba(34, 28, 42, 0.08);
+    --display: 'Fredoka', 'Avenir Next Rounded', 'Trebuchet MS', system-ui, sans-serif;
+    --body: 'Nunito Sans', 'Avenir Next', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+    --s1: 0.8125rem; --s2: 1rem; --s3: 1.25rem; --s4: 1.75rem; --s5: 2.5rem; --s6: clamp(2.75rem, 7vw, 5rem);
+  }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --ground: #15121a; --paper: #1e1a25; --ink: #f2eef7; --muted: #a59db0; --line: #322b3c;
+    --plum: #a08bff; --ember: #ffaa55; --mint: #55c99b; --shadow: rgba(0, 0, 0, 0.35); color-scheme: dark; } }
+  :root[data-theme="dark"] { --ground: #15121a; --paper: #1e1a25; --ink: #f2eef7; --muted: #a59db0; --line: #322b3c;
+    --plum: #a08bff; --ember: #ffaa55; --mint: #55c99b; --shadow: rgba(0, 0, 0, 0.35); color-scheme: dark; }
+
+  * { box-sizing: border-box; }
+  body { background: var(--ground); color: var(--ink); font: 400 var(--s2)/1.6 var(--body); }
+  .wrap { max-width: 1100px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  h1, h2, h3 { font-family: var(--display); font-weight: 600; text-wrap: balance; margin: 0; line-height: 1.08; }
+  h2 { font-size: var(--s5); }
+  h3 { font-size: var(--s3); }
+  p { margin: 0; max-width: 64ch; }
+  code, .mono { font-family: var(--mono); font-size: 0.86em; }
+  .eyebrow { font: 800 var(--s1)/1 var(--body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--plum); }
+  .lede { font-size: var(--s3); color: var(--muted); line-height: 1.5; }
+
+  /* Hero: the shelf */
+  .hero { padding-block: 48px 24px; display: grid; gap: 20px; }
+  .hero h1 { font-size: var(--s6); letter-spacing: -0.01em; }
+  .hero h1 span { color: var(--plum); }
+  .shelf { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-block: 8px 16px; }
+  .shelf img { flex: 0 0 auto; width: clamp(140px, 18vw, 190px); aspect-ratio: 1; object-fit: cover; border-radius: 22px;
+    scroll-snap-align: start; box-shadow: 0 10px 24px var(--shadow); background: var(--paper); }
+
+  section.chapter { padding-block: 56px; border-top: 1px solid var(--line); display: grid; gap: 24px; }
+  .chapter-head { display: grid; gap: 10px; }
+
+  /* Moodboard: masonry */
+  .mood { columns: 4 200px; column-gap: 12px; }
+  .mood > * { break-inside: avoid; margin: 0 0 12px; border-radius: 18px; overflow: hidden; display: block; }
+  .mood img { width: 100%; display: block; }
+  .mood .word { background: var(--paper); border: 1px solid var(--line); padding: 18px; font: 600 var(--s4)/1.1 var(--display); }
+  .mood .word small { display: block; font: 400 var(--s1)/1.4 var(--body); color: var(--muted); margin-top: 6px; }
+  .mood .swatch { padding: 18px; min-height: 120px; display: flex; align-items: flex-end; font: 500 var(--s1) var(--mono); }
+
+  /* Principles */
+  .rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; counter-reset: rule; }
+  .rule { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 18px; display: grid; gap: 6px; counter-increment: rule; }
+  .rule h3::before { content: counter(rule) "  "; color: var(--plum); }
+  .rule p { color: var(--muted); font-size: 0.95rem; }
+
+  /* Anatomy */
+  .anatomy { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 28px; align-items: center; }
+  @media (max-width: 760px) { .anatomy { grid-template-columns: minmax(0, 1fr); } }
+  .anatomy figure { margin: 0; position: relative; }
+  .anatomy figure img { width: 100%; border-radius: 22px; display: block; }
+  .reads { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+  .reads li { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 12px; align-items: start; }
+  .reads b { font: 600 var(--s4)/1 var(--display); color: var(--plum); }
+  .reads span { color: var(--muted); }
+  .reads strong { color: var(--ink); display: block; }
+
+  /* Families */
+  .families { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+  .family { background: var(--paper); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; }
+  .family img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+  .family div { padding: 14px 16px 18px; display: grid; gap: 6px; align-content: start; }
+  .family p { color: var(--muted); font-size: 0.92rem; }
+  .tag { font: 500 0.75rem/1.4 var(--mono); color: var(--plum); }
+  .family.origin { border-style: dashed; }
+
+  /* Materials */
+  .materials { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 16px; background: var(--paper); }
+  .materials th, .materials td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .materials th { font: 800 var(--s1) var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  .materials tr:last-child td { border-bottom: 0; }
+
+  /* Palette */
+  .palettes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+  .pal { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 14px; display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 14px; align-items: center; }
+  .pal img { width: 72px; height: 72px; border-radius: 14px; object-fit: cover; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { display: flex; align-items: center; gap: 6px; font: 500 0.72rem var(--mono); color: var(--muted); }
+  .chip i { width: 18px; height: 18px; border-radius: 6px; display: inline-block; border: 1px solid var(--line); }
+
+  /* Do / Don't */
+  .dd { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+  .dd ul { margin: 0; padding: 18px 18px 18px 36px; border-radius: 18px; background: var(--paper); border: 1px solid var(--line); display: grid; gap: 8px; }
+  .dd .do { border-top: 4px solid var(--mint); }
+  .dd .dont { border-top: 4px solid var(--ember); }
+  .dd h3 { margin-left: -18px; }
+
+  /* Prompt */
+  pre { margin: 0; background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 16px; overflow-x: auto;
+    font: 400 0.82rem/1.6 var(--mono); white-space: pre-wrap; word-break: break-word; }
+  .layer { color: var(--plum); font-weight: 500; }
+  .copyrow { display: flex; gap: 10px; align-items: center; }
+  button { font: 800 var(--s1) var(--body); border: 0; border-radius: 10px; padding: 9px 14px; background: var(--plum); color: #fff; cursor: pointer; }
+  button:focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
+
+  .sizes { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-end; }
+  .sizes figure { margin: 0; display: grid; gap: 6px; justify-items: center; font: 500 0.75rem var(--mono); color: var(--muted); }
+  .sizes img { border-radius: 22%; display: block; }
+  footer { padding-block: 40px 56px; border-top: 1px solid var(--line); color: var(--muted); font-size: var(--s1); }
+  @media (prefers-reduced-motion: no-preference) { .shelf img { transition: transform .25s ease; } .shelf img:hover { transform: translateY(-4px) rotate(-1.5deg); } }
+</style>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Brand book · v2 · dezembro 2026</span>
+    <h1>Qualquer coisa vira <span>fofo</span>.</h1>
+    <p class="lede">Guia para quem desenha mascotes com o Fofo. Pode ser um dragão, um tablet, uma casa ou um purificador de ar. Cada personagem tem que parecer um brinquedo de verdade, ter cara própria e ser reconhecível em 28 px.</p>
+    <div class="shelf" aria-label="Prateleira de mascotes">
+      <img src="mascots/showcase-dragon/render.webp" alt="Brasa, dragão de feltro com coroa e livro">
+      <img src="mascots/showcase-unicorn/render.webp" alt="Aurum, unicórnio dourado">
+      <img src="mascots/showcase-tin-robot/render.webp" alt="Corda, robô de corda de lata">
+      <img src="mascots/showcase-house/render.webp" alt="Lar, casinha de madeira com chave">
+      <img src="mascots/showcase-car/render.webp" alt="Vrum, carrinho de plástico de óculos escuros">
+      <img src="mascots/starter-jelly/render.webp" alt="Jelly, gota de gel com coroa">
+      <img src="mascots/slack-huddle/render.webp" alt="Huddle, mochi de crochê com gorro e caneca">
+      <img src="mascots/linear-vector/render.webp" alt="Vector, robô de vinil com visor">
+      <img src="mascots/starter-bunny/render.webp" alt="Bun, coelhinho de crochê com coração">
+      <img src="mascots/figma-patch/render.webp" alt="Patch, bolinha de massinha com boné e pincel">
+      <img src="mascots/canva-doodle/render.webp" alt="Doodle, estrela de vinil com boina">
+      <img src="mascots/mood-penguin-cafe/render.webp" alt="Pingo, pinguim de feltro">
+      <img src="mascots/hubspot-sprocket/render.webp" alt="Sprocket, cubo de feltro com rosto de tela">
+    </div>
+  </header>
+
+  <section class="chapter" id="moodboard">
+    <div class="chapter-head">
+      <span class="eyebrow">01 · Moodboard</span>
+      <h2>Dá vontade de apertar.</h2>
+      <p class="lede">Tudo que é tátil, pequeno e um pouco tímido. Material de verdade, luz de estúdio macia e um rosto mínimo que carrega a emoção inteira.</p>
+    </div>
+    <div class="mood">
+      <img src="mascots/starter-bunny/render.webp" alt="Coelhinho de crochê">
+      <div class="word">Tátil<small>Você sabe a textura antes de tocar: lã, feltro, gel, vinil, massinha.</small></div>
+      <img src="mascots/spotify-groove/render.webp" alt="Gota de gel verde com fones">
+      <div class="swatch" style="background:#4a154b;color:#f4ede4">#4a154b · ameixa tricô</div>
+      <img src="mascots/notion-inkwell/render.webp" alt="Cubo de feltro branco com boina">
+      <div class="word">Pequeno<small>Membros curtos, rosto no terço superior, base firme no chão.</small></div>
+      <img src="mascots/airbnb-hosty/render.webp" alt="Urso de crochê com casinha">
+      <div class="swatch" style="background:#ffb53d;color:#2a2140">#ffb53d · chama âmbar</div>
+      <img src="mascots/starter-wizard/render.webp" alt="Nuvem peluda de mago">
+      <img src="mascots/shopify-bagel/render.webp" alt="Pera de massinha com sacola">
+      <div class="word">Um sinal só<small>Cor do corpo + uma assinatura. O resto é silêncio.</small></div>
+      <img src="mascots/stripe-penny/render.webp" alt="Pelúcia de capuz em veludo com moeda">
+      <div class="swatch" style="background:#7fb2e5;color:#1d2a3a">#7fb2e5 · cachecol céu</div>
+      <img src="mascots/starter-bunny/render.webp" alt="Coelha de crochê com coração">
+      <img src="mascots/starter-jelly/render.webp" alt="Gelatina azul com coroa">
+      <div class="word">Honesto<small>Sem logo, sem letra, sem truque. A marca aparece na cor, no material e no objeto.</small></div>
+      <img src="mascots/starter-sprout/render.webp" alt="Mochi de feltro com broto">
+    </div>
+  </section>
+
+  <section class="chapter" id="qualquer-coisa">
+    <div class="chapter-head">
+      <span class="eyebrow">02 · Qualquer assunto</span>
+      <h2>Do dragão ao filtro de ar, a mesma alma</h2>
+      <p class="lede">São 71 assuntos no catálogo (bichos, fantasia, brinquedos, tecnologia, veículos, imóveis, esporte, comida, natureza e casa) e 80 gadgets em oito encaixes. O que não estiver no catálogo, a IA desenha como silhueta própria, e o validador confere.</p>
+    </div>
+    <div class="families">
+      <article class="family"><img src="mascots/showcase-dragon/render.webp" alt="Brasa"><div><h3>Brasa</h3><span class="tag">dragon · felt · scales · crown + book</span><p>Dragão medieval que guarda as histórias de dormir.</p></div></article>
+      <article class="family"><img src="mascots/showcase-unicorn/render.webp" alt="Aurum"><div><h3>Aurum</h3><span class="tag">unicorn · metal · flower-crown</span><p>Unicórnio dourado que comemora cada pequena vitória.</p></div></article>
+      <article class="family"><img src="mascots/showcase-soccer/render.webp" alt="Gol"><div><h3>Gol</h3><span class="tag">soccer-ball · rubber · headband + medal</span><p>Bola que torce mais alto que o estádio.</p></div></article>
+      <article class="family"><img src="mascots/showcase-tablet/render.webp" alt="Tab"><div><h3>Tab</h3><span class="tag">tablet · vinyl · glasses + chart</span><p>Tablet de óculos que sempre tem a resposta.</p></div></article>
+      <article class="family"><img src="mascots/showcase-tin-robot/render.webp" alt="Corda"><div><h3>Corda</h3><span class="tag">wind-up-robot · tin · screen · wrench</span><p>Robô de corda da caixa de brinquedos do avô.</p></div></article>
+      <article class="family"><img src="mascots/showcase-house/render.webp" alt="Lar"><div><h3>Lar</h3><span class="tag">house · wood · key</span><p>A casa que entrega a chave do lar novo.</p></div></article>
+      <article class="family"><img src="mascots/showcase-car/render.webp" alt="Vrum"><div><h3>Vrum</h3><span class="tag">car · plastic · sunglasses · wheels</span><p>Carrinho que faz de cada tarefa uma viagem.</p></div></article>
+      <article class="family"><img src="mascots/showcase-purifier/render.webp" alt="Brisa"><div><h3>Brisa</h3><span class="tag">air-purifier · porcelain · sprout</span><p>Purificador que brota quando o ar está limpo.</p></div></article>
+      <article class="family origin"><img src="mascots/showcase-balloon/render.webp" alt="Céu"><div><h3>Céu</h3><span class="tag">custom · paper</span><p>Balão de ar quente fora do catálogo, desenhado pela IA e validado.</p></div></article>
+    </div>
+  </section>
+
+  <section class="chapter" id="entrevista">
+    <div class="chapter-head">
+      <span class="eyebrow">03 · Processo</span>
+      <h2>Entrevista primeiro, desenho depois</h2>
+      <p class="lede">A skill nunca desenha antes de perguntar. São no mínimo três perguntas numa rodada só. Depois vêm três direções e uma recomendação.</p>
+    </div>
+    <ol class="reads">
+      <li><b>1</b><span><strong>Para que serve?</strong>Produto, público e onde o mascote vai morar: ícone, onboarding, stickers, redes.</span></li>
+      <li><b>2</b><span><strong>Como deve parecer, e o que pode ser?</strong>Duas ou três sensações e uma ideia de assunto, ou "me surpreenda".</span></li>
+      <li><b>3</b><span><strong>Quais as regras visuais?</strong>Cores da marca, materiais que ama ou odeia, o que evitar.</span></li>
+      <li><b>4</b><span><strong>Três direções</strong>Que diferem em assunto ou família, não só em cor. Uma vem recomendada.</span></li>
+      <li><b>5</b><span><strong>Spec, make e imagem</strong>A própria IA que roda a skill gera a imagem quando consegue. Se não conseguir, a máquina usa o que tiver; em último caso, entrega o prompt.</span></li>
+    </ol>
+  </section>
+
+  <section class="chapter" id="animacao">
+    <div class="chapter-head">
+      <span class="eyebrow">04 · Animação</span>
+      <h2>Cinco estados, um arquivo cada</h2>
+      <p class="lede">SVGs animados com CSS: funcionam em README, site e app, e param para quem prefere menos movimento. Os gadgets animam junto (chama cintila, hélice gira, antena pisca).</p>
+    </div>
+    <div class="sizes">
+      <figure><img src="mascots/showcase-dragon/idle.svg" width="150" height="150" alt="Brasa respirando">idle</figure>
+      <figure><img src="mascots/showcase-soccer/happy.svg" width="150" height="150" alt="Gol pulando">happy</figure>
+      <figure><img src="mascots/showcase-tablet/wave.svg" width="150" height="150" alt="Tab acenando">wave</figure>
+      <figure><img src="mascots/showcase-tin-robot/think.svg" width="150" height="150" alt="Corda pensando">think</figure>
+      <figure><img src="mascots/showcase-house/celebrate.svg" width="150" height="150" alt="Lar comemorando">celebrate</figure>
+      <figure><img src="mascots/mood-bulb-scholar/idle.svg" width="150" height="150" alt="Ideia respirando">idle</figure>
+    </div>
+  </section>
+
+  <section class="chapter" id="principios">
+    <div class="chapter-head">
+      <span class="eyebrow">05 · Princípios</span>
+      <h2>O que toda família compartilha</h2>
+    </div>
+    <div class="rules">
+      <div class="rule"><h3>Um volume só</h3><p>Uma silhueta macia e legível, sem pescoço, apoiada numa base.</p></div>
+      <div class="rule"><h3>O rosto lê primeiro</h3><p>Grande o bastante para 28 px. Traços um pouco acima do centro da área do rosto.</p></div>
+      <div class="rule"><h3>Traços mínimos</h3><p>Olhos pequenos e afastados, boca em linha ou em D. Nada de sobrancelha, dente ou pupila realista.</p></div>
+      <div class="rule"><h3>Material de verdade</h3><p>Pelo, fio, feltro, massinha, vinil ou gel. O material decide o gênero da imagem.</p></div>
+      <div class="rule"><h3>Mãos que abraçam</h3><p>Membros curtos ou nenhum. Sem dedos; objetos são abraçados, não segurados.</p></div>
+      <div class="rule"><h3>Luz de estúdio</h3><p>Luz principal grande e difusa do alto à esquerda, sombra de contato, enquadramento centrado em três quartos.</p></div>
+      <div class="rule"><h3>Dois sinais</h3><p>Cor do corpo + uma assinatura (cabeça, chapéu ou objeto). Três acessórios já é bagunça.</p></div>
+    </div>
+  </section>
+
+  <section class="chapter" id="anatomia">
+    <div class="chapter-head">
+      <span class="eyebrow">06 · Anatomia e leitura</span>
+      <h2>Em 28 px, a ordem de leitura é fixa</h2>
+    </div>
+    <div class="anatomy">
+      <figure><img src="mascots/starter-bunny/idle.svg" alt="Preview vetorial do Bun"></figure>
+      <ol class="reads">
+        <li><b>1</b><span><strong>Rosto</strong>Olhos de ponto de crochê e blush. É a emoção do produto.</span></li>
+        <li><b>2</b><span><strong>Cor do corpo</strong>A cor primária da marca. Aqui, lã rosa.</span></li>
+        <li><b>3</b><span><strong>Assinatura</strong>Orelhas de coelho. Só uma.</span></li>
+        <li><b>4</b><span><strong>Detalhe de apoio</strong>O coração nas mãos traz a cor secundária.</span></li>
+        <li><b>5</b><span><strong>Cena</strong>Fundo num tom suave da marca. Escuro com brilho de contorno só quando o produto pede noite ou premium.</span></li>
+      </ol>
+    </div>
+    <p>O preview vetorial (acima) sai do mesmo JSON que gera a imagem final. Use-o para decidir forma e cor em segundos; gere o render só quando a leitura estiver certa.</p>
+  </section>
+
+  <section class="chapter" id="familias">
+    <div class="chapter-head">
+      <span class="eyebrow">07 · Famílias</span>
+      <h2>Escolha a família antes da cor</h2>
+      <p class="lede">O capuz com janela de rosto foi a inspiração inicial. É uma família entre muitas, não o padrão.</p>
+    </div>
+    <div class="families">
+      <article class="family"><img src="mascots/slack-huddle/render.webp" alt="Amigurumi"><div><h3>Amigurumi</h3><span class="tag">knit · button/stitch eyes</span><p>Feito à mão, quente. Família, crianças, casa.</p></div></article>
+      <article class="family"><img src="mascots/starter-sprout/render.webp" alt="Mochi"><div><h3>Mochi</h3><span class="tag">mochi/blob · open face</span><p>Aconchego, bem-estar, rotina.</p></div></article>
+      <article class="family"><img src="mascots/linear-vector/render.webp" alt="Robô macio"><div><h3>Robô macio</h3><span class="tag">visor/screen · pixel eyes</span><p>Tecnologia, IA, ferramentas de dev.</p></div></article>
+      <article class="family"><img src="mascots/starter-jelly/render.webp" alt="Objeto vivo"><div><h3>Objeto vivo</h3><span class="tag">drop/cloud/star · gel/vinyl</span><p>Energia, luz, clima, ideias.</p></div></article>
+      <article class="family"><img src="mascots/figma-patch/render.webp" alt="Massinha"><div><h3>Massinha</h3><span class="tag">clay</span><p>Brincalhão, criativo, artesanal.</p></div></article>
+      <article class="family"><img src="mascots/mood-penguin-cafe/render.webp" alt="Criatura de feltro"><div><h3>Criatura de feltro</h3><span class="tag">felt/wool/shaggy · wings</span><p>Bichos gentis, natureza, calma.</p></div></article>
+      <article class="family"><img src="mascots/showcase-tin-robot/render.webp" alt="Brinquedo vintage"><div><h3>Brinquedo vintage</h3><span class="tag">tin · wood · plastic</span><p>Nostalgia de caixa de brinquedos, sem copiar personagem nenhum.</p></div></article>
+      <article class="family"><img src="mascots/showcase-tablet/render.webp" alt="Gadget amigo"><div><h3>Gadget amigo</h3><span class="tag">tablet · phone · purifier</span><p>Tecnologia que dá vontade de abraçar.</p></div></article>
+      <article class="family"><img src="mascots/showcase-car/render.webp" alt="Veículo"><div><h3>Veiculozinho</h3><span class="tag">car · bus · plane · wheels</span><p>Movimento, entrega, viagem.</p></div></article>
+      <article class="family"><img src="mascots/showcase-house/render.webp" alt="Imóvel"><div><h3>Imovelzinho</h3><span class="tag">house · apartment · shop</span><p>Lar, imobiliária, lugares.</p></div></article>
+      <article class="family origin"><img src="mascots/stripe-penny/render.webp" alt="Pelúcia de capuz"><div><h3>Pelúcia de capuz</h3><span class="tag">hood · window face</span><p>Companheiro clássico. Exige corpo não-creme e traços próprios.</p></div></article>
+    </div>
+  </section>
+
+  <section class="chapter" id="materiais">
+    <div class="chapter-head">
+      <span class="eyebrow">08 · Materiais</span>
+      <h2>18 materiais: trocar o material é o maior salto criativo</h2>
+    </div>
+    <div class="table-scroll">
+      <table class="materials">
+        <thead><tr><th>material</th><th>vira na imagem</th><th>quando usar</th></tr></thead>
+        <tbody>
+          <tr><td><code>plush</code></td><td>pelúcia colecionável</td><td>padrão abraçável</td></tr>
+          <tr><td><code>shaggy</code></td><td>criatura de pelo longo</td><td>mágico, selvagem</td></tr>
+          <tr><td><code>velvet</code></td><td>art toy com flocagem</td><td>premium, fintech</td></tr>
+          <tr><td><code>wool</code></td><td>pelúcia bouclé</td><td>cordeiros, casa</td></tr>
+          <tr><td><code>knit</code></td><td>amigurumi de crochê</td><td>feito à mão, infantil</td></tr>
+          <tr><td><code>felt</code></td><td>boneco de feltro agulhado</td><td>delicado, artesanal</td></tr>
+          <tr><td><code>vinyl</code></td><td>art toy de vinil brilhante</td><td>tech, ousado</td></tr>
+          <tr><td><code>clay</code></td><td>personagem de stop-motion</td><td>criativo, peculiar</td></tr>
+          <tr><td><code>gel</code></td><td>bala de goma translúcida</td><td>luz, energia, clima</td></tr>
+          <tr><td><code>plastic</code></td><td>brinquedo de plástico dos anos 90</td><td>nostalgia, ação</td></tr>
+          <tr><td><code>tin</code></td><td>brinquedo de corda de lata</td><td>vintage, mecânico</td></tr>
+          <tr><td><code>wood</code></td><td>brinquedo de madeira pintada</td><td>casa, natural, infantil</td></tr>
+          <tr><td><code>porcelain</code></td><td>figura de porcelana esmaltada</td><td>delicado, premium</td></tr>
+          <tr><td><code>glass</code></td><td>vidro soprado</td><td>luz, pureza</td></tr>
+          <tr><td><code>metal</code></td><td>metal polido arredondado</td><td>troféu, premium, ouro</td></tr>
+          <tr><td><code>rubber</code></td><td>brinquedo de borracha de banho</td><td>esporte, banho, bebês</td></tr>
+          <tr><td><code>paper</code></td><td>papercraft dobrado</td><td>viagem, artesanal, leve</td></tr>
+          <tr><td><code>foam</code></td><td>espuma macia tipo marshmallow</td><td>conforto, sono</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="chapter" id="paleta">
+    <div class="chapter-head">
+      <span class="eyebrow">09 · Paleta</span>
+      <h2>Corpo, rosto, acessório, cena</h2>
+      <p class="lede">Corpo na cor primária da marca. Acessório na secundária. Cena num tom claro da marca, ou escura com brilho de contorno.</p>
+    </div>
+    <div class="palettes">
+      <div class="pal"><img src="mascots/starter-bunny/render.webp" alt=""><div><h3>Bun</h3><div class="chips"><span class="chip"><i style="background:#f4a6b8"></i>#f4a6b8 corpo</span><span class="chip"><i style="background:#ff4f7b"></i>#ff4f7b coração</span><span class="chip"><i style="background:#fff0f4"></i>#fff0f4 cena</span></div></div></div>
+      <div class="pal"><img src="mascots/starter-jelly/render.webp" alt=""><div><h3>Jelly</h3><div class="chips"><span class="chip"><i style="background:#7cc3f0"></i>#7cc3f0 corpo</span><span class="chip"><i style="background:#f5c542"></i>#f5c542 coroa</span><span class="chip"><i style="background:#ff5996"></i>#ff5996 gemas</span><span class="chip"><i style="background:#eaf6ff"></i>#eaf6ff cena</span></div></div></div>
+      <div class="pal"><img src="mascots/linear-vector/render.webp" alt=""><div><h3>Vector</h3><div class="chips"><span class="chip"><i style="background:#5e6ad2"></i>#5e6ad2 corpo</span><span class="chip"><i style="background:#151826"></i>#151826 visor</span><span class="chip"><i style="background:#8b93ff"></i>#8b93ff brilho</span></div></div></div>
+      <div class="pal"><img src="mascots/slack-huddle/render.webp" alt=""><div><h3>Huddle</h3><div class="chips"><span class="chip"><i style="background:#4a154b"></i>#4a154b corpo</span><span class="chip"><i style="background:#36c5f0"></i>#36c5f0 gorro</span><span class="chip"><i style="background:#e01e5a"></i>#e01e5a caneca</span></div></div></div>
+    </div>
+  </section>
+
+  <section class="chapter" id="regras">
+    <div class="chapter-head">
+      <span class="eyebrow">10 · Faça / Evite</span>
+      <h2>Regras que o validador já cobra</h2>
+    </div>
+    <div class="dd">
+      <ul class="do"><h3>Faça</h3>
+        <li>Escolha a família pela sensação do produto.</li>
+        <li>Use pelo menos três traços próprios (cor, assunto, material, rosto, membros, padrão ou gadgets).</li>
+        <li>Teste em 28 px antes de gerar o render.</li>
+        <li>Dê ao <code>brief</code> uma frase viva: ela chega ao modelo de imagem.</li>
+        <li>Nomeie o personagem no idioma do produto.</li>
+      </ul>
+      <ul class="dont"><h3>Evite</h3>
+        <li>Capuz creme com janela de rosto e nada mais: é a cópia de um mascote comercial.</li>
+        <li>Logos, letras ou símbolos de outras marcas.</li>
+        <li>Olhos de anime, dentes, dedos, pescoço comprido.</li>
+        <li>Contorno 2D de desenho animado.</li>
+        <li>Mais de três gadgets no mesmo personagem.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="chapter" id="prompt">
+    <div class="chapter-head">
+      <span class="eyebrow">11 · Receita de prompt</span>
+      <h2>O mesmo JSON vira o prompt final</h2>
+      <p class="lede">Cada camada vem de um campo do spec, sempre com as mesmas palavras. É isso que mantém uma galeria inteira coerente.</p>
+    </div>
+    <pre id="prompt-text"><span class="layer">[gênero ← material]</span> A high-end 3D render of an original cute character named "Jelly": a squishy translucent gummy toy with subsurface scattering.
+<span class="layer">[assunto + superfície + cor]</span> The character is a squat, wide, soft mound-shaped body, low and round like a beanbag, reimagined as a soft, chunky, rounded toy…, made of translucent soft-touch jelly…, in sky blue (#7cc3f0).
+<span class="layer">[rosto]</span> Its tiny face sits directly on the body… two small glossy black bead eyes set wide apart, a tiny, thin, centered smile, and soft blush on the cheeks. No eyebrows, no nose, no teeth.
+<span class="layer">[membros + gadgets]</span> It has no arms and no legs; it just sits on its base. It wears a small rounded toy crown with gems in honey gold (#f5c542) with hot pink (#ff5996) accents.
+<span class="layer">[cena + luz + câmera]</span> Scene: a soft, clean studio backdrop in snow white (#eaf6ff)… large soft key light from the upper left… front three-quarter view, square 1:1 frame.
+<span class="layer">[guardas]</span> Make it charming and original, not a copy of any existing mascot, brand character or movie toy. No text, no letters, no logos, no watermark.</pre>
+    <div class="copyrow"><button type="button" id="copy-cmd">Copiar comando</button><span class="mono" id="cmd">node scripts/make.ts gallery/starters/starter-jelly.json --image</span></div>
+  </section>
+
+  <section class="chapter" id="tamanhos">
+    <div class="chapter-head">
+      <span class="eyebrow">12 · Entrega</span>
+      <h2>Teste nos tamanhos reais</h2>
+    </div>
+    <div class="sizes">
+      <figure><img src="mascots/starter-jelly/render.webp" width="28" height="28" alt="28 px">28 px · avatar</figure>
+      <figure><img src="mascots/starter-jelly/render.webp" width="48" height="48" alt="48 px">48 px · lista</figure>
+      <figure><img src="mascots/starter-jelly/render.webp" width="96" height="96" alt="96 px">96 px · ícone</figure>
+      <figure><img src="mascots/starter-jelly/render.webp" width="180" height="180" alt="180 px">180 px · onboarding</figure>
+    </div>
+    <p>Entregue a pasta do <code>make</code>: spec, preview, os cinco SVGs animados, prompt, folha <code>index.html</code> e o render 1024 px. Versões de expressão saem trocando só <code>face.eyes</code> e <code>face.mouth</code>.</p>
+  </section>
+
+  <footer>Fofo · brand book v2. Mascotes de produtos conhecidos são conceitos não oficiais, sem afiliação. Imagens geradas por IA a partir dos prompts do projeto.</footer>
+</div>
+<script>
+  document.getElementById('copy-cmd').addEventListener('click', async (e) => {
+    const b = e.currentTarget; const text = document.getElementById('cmd').textContent;
+    try { await navigator.clipboard.writeText(text); b.textContent = 'Copiado'; }
+    catch { const r = document.createRange(); r.selectNodeContents(document.getElementById('cmd')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selecionado'; }
+    setTimeout(() => { b.textContent = 'Copiar comando'; }, 1500);
+  });
+</script>

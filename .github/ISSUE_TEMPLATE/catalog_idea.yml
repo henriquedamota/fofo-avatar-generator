@@ -1,0 +1,33 @@
+name: New subject, gadget or material
+description: Suggest something Fofo should be able to make or wear.
+labels: [catalog, idea]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Subject (what the mascot is)
+        - Gadget (what it wears or holds)
+        - Material
+        - Pattern
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: "teapot, lighthouse, beret, terrazzo…"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What it is for
+      description: Which kind of product or brand would use it, and how it should look as a soft toy.
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: Contribution
+      options:
+        - label: I'd like to open the PR myself

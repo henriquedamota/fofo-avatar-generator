@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "id": "mood-tin-rocket",
+  "name": "Apolo",
+  "brief": "A vintage tin rocket toy that counts down every launch with sparkling eyes.",
+  "subject": {
+    "kind": "rocket"
+  },
+  "material": "tin",
+  "colors": {
+    "body": "#36a3d9",
+    "accent": "#e5483b"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "big",
+    "mouth": "open",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "goggles",
+      "color": "#8c5a3c",
+      "accent": "#cfe6fa"
+    }
+  ],
+  "pose": "wave",
+  "scene": {
+    "background": "#1b2340",
+    "glow": "#ffb53d"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "id": "stripe-penny",
+  "name": "Penny",
+  "brief": "Precise, polished and a little proud of how smoothly things just work.",
+  "subject": {
+    "kind": "hood"
+  },
+  "material": "velvet",
+  "colors": {
+    "body": "#635bff"
+  },
+  "face": {
+    "style": "window",
+    "panel": "#f7e6df",
+    "eyes": "bead",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "stubby",
+  "gadgets": [
+    {
+      "kind": "scarf",
+      "color": "#00d4ff",
+      "accent": "#ff5996"
+    },
+    {
+      "kind": "coin",
+      "color": "#f5c542"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#0a2540",
+    "glow": "#7a73ff"
+  }
+}

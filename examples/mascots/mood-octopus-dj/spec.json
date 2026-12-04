@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "id": "mood-octopus-dj",
+  "name": "Polvo",
+  "brief": "A crochet octopus DJ who mixes eight playlists at once and never misses a beat.",
+  "subject": {
+    "kind": "octopus"
+  },
+  "material": "knit",
+  "colors": {
+    "body": "#ff6fa8"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "happy",
+    "mouth": "open",
+    "blush": true
+  },
+  "limbs": "none",
+  "gadgets": [
+    {
+      "kind": "headphones",
+      "color": "#2b2d42",
+      "accent": "#36c5f0"
+    }
+  ],
+  "pose": "rest",
+  "scene": {
+    "background": "#fdeef4"
+  }
+}

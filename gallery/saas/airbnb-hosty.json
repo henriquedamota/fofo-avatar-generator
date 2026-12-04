@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "id": "airbnb-hosty",
+  "name": "Hosty",
+  "brief": "A welcoming host who leaves the porch light on and a note on the table.",
+  "subject": {
+    "kind": "bean"
+  },
+  "material": "knit",
+  "colors": {
+    "body": "#ff5a5f"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "button",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "stubby",
+  "gadgets": [
+    {
+      "kind": "bear-ears",
+      "color": "#ff5a5f",
+      "accent": "#ffd3cf"
+    },
+    {
+      "kind": "house",
+      "color": "#ffffff",
+      "accent": "#ff5a5f"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#fff3ee"
+  }
+}

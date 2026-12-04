@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "id": "slack-huddle",
+  "name": "Huddle",
+  "brief": "Warm and chatty; always the first to say good morning in the channel.",
+  "subject": {
+    "kind": "mochi"
+  },
+  "material": "knit",
+  "colors": {
+    "body": "#4a154b"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "button",
+    "mouth": "open",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "beanie",
+      "color": "#36c5f0",
+      "accent": "#ecb22e"
+    },
+    {
+      "kind": "mug",
+      "color": "#e01e5a",
+      "accent": "#7a4b2a"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#f4ede4"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "id": "figma-patch",
+  "name": "Patch",
+  "brief": "A playful maker who sketches on everything, including the napkins.",
+  "subject": {
+    "kind": "blob"
+  },
+  "material": "clay",
+  "colors": {
+    "body": "#a259ff"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "wink",
+    "mouth": "open",
+    "blush": true
+  },
+  "limbs": "stubby",
+  "gadgets": [
+    {
+      "kind": "cap",
+      "color": "#f24e1e",
+      "accent": "#ff7262"
+    },
+    {
+      "kind": "paintbrush",
+      "color": "#1abcfe",
+      "accent": "#0acf83"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#f5f2ff"
+  }
+}

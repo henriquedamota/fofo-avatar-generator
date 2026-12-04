@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "id": "notion-inkwell",
+  "name": "Inkwell",
+  "brief": "A calm, tidy note-taker who loves a blank page and a well-made list.",
+  "subject": {
+    "kind": "cube"
+  },
+  "material": "felt",
+  "colors": {
+    "body": "#f7f5ef"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "stitch",
+    "mouth": "smile",
+    "blush": false
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "beret",
+      "color": "#121212"
+    },
+    {
+      "kind": "book",
+      "color": "#2b2b2b",
+      "accent": "#f7f5ef"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#e8e6e0"
+  }
+}

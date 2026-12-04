@@ -1,0 +1,27 @@
+name: Bug report
+description: Something renders wrong, crashes or fails validation unexpectedly.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you expected and what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: spec
+    attributes:
+      label: Spec
+      description: The JSON spec that triggers it (remove anything private).
+      render: json
+  - type: textarea
+    id: output
+    attributes:
+      label: Output or screenshot
+      description: Error messages, the command you ran, or a screenshot of the SVG/sheet.
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: "Node 22.18, macOS 15"

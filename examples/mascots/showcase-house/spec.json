@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "id": "showcase-house",
+  "name": "Lar",
+  "brief": "A cosy little house who hands you the key to your new home with a warm welcome.",
+  "subject": {
+    "kind": "house"
+  },
+  "material": "wood",
+  "colors": {
+    "body": "#f6e7cf",
+    "accent": "#c66b4a"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "happy",
+    "mouth": "open",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "key",
+      "color": "#f5c542"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#fff3ea"
+  }
+}

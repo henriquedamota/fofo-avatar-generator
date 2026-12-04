@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "id": "starter-wizard",
+  "name": "Nimbus",
+  "subject": {
+    "kind": "cloud"
+  },
+  "material": "shaggy",
+  "colors": {
+    "body": "#b9a5e8"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "big",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "wizard",
+      "color": "#1f2a5c",
+      "accent": "#ffd166"
+    },
+    {
+      "kind": "orb",
+      "color": "#7cc3f0",
+      "accent": "#cfe6fa"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#1b1d3a",
+    "glow": "#7cc3f0"
+  }
+}

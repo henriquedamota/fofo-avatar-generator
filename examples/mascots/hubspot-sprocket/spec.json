@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "id": "hubspot-sprocket",
+  "name": "Sprocket",
+  "brief": "An upbeat growth buddy who celebrates every new lead like a birthday.",
+  "subject": {
+    "kind": "cube"
+  },
+  "material": "felt",
+  "colors": {
+    "body": "#ff7a59"
+  },
+  "face": {
+    "style": "screen",
+    "panel": "#2d2a32",
+    "eyes": "pixel",
+    "mouth": "open",
+    "blush": true
+  },
+  "limbs": "stubby",
+  "gadgets": [
+    {
+      "kind": "chart",
+      "color": "#ffffff",
+      "accent": "#ff7a59"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#fdf3ec",
+    "glow": "#ffd166"
+  }
+}

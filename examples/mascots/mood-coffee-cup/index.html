@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cafezinho</title>
+<style>
+:root{--bg:#f4f2f7;--ink:#221c2a;--muted:#6c6477;--card:#fff;--line:#e2dde9}
+@media (prefers-color-scheme:dark){:root{--bg:#15121a;--ink:#f2eef7;--muted:#a59db0;--card:#1e1a25;--line:#322b3c}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif;padding:24px max(16px,env(safe-area-inset-left))}
+h1{font-size:28px;margin:0 0 4px}p{color:var(--muted);margin:0 0 20px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+figure img{display:block;width:100%;aspect-ratio:1}figcaption{padding:6px 10px;font-size:13px;color:var(--muted)}
+.hero{max-width:420px;margin-bottom:16px}
+pre{white-space:pre-wrap;word-break:break-word;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:12.5px}
+</style></head><body>
+<h1>Cafezinho</h1><p>A cheerful paper to-go coffee cup who shows up first on Monday and makes everyone smile.</p>
+<figure class="hero"><img src="render.webp" alt="Rendered Cafezinho"><figcaption>render</figcaption></figure><div class="grid"><figure><img src="idle.svg" alt="Cafezinho, idle"><figcaption>idle</figcaption></figure><figure><img src="happy.svg" alt="Cafezinho, happy"><figcaption>happy</figcaption></figure><figure><img src="wave.svg" alt="Cafezinho, wave"><figcaption>wave</figcaption></figure><figure><img src="think.svg" alt="Cafezinho, thinking"><figcaption>thinking</figcaption></figure><figure><img src="celebrate.svg" alt="Cafezinho, celebrate"><figcaption>celebrate</figcaption></figure><figure><img src="preview.svg" alt="Cafezinho, static"><figcaption>static</figcaption></figure></div>
+<h2>Image prompt</h2><pre>A high-end 3D render of an original cute character named &quot;Cafezinho&quot;: a handmade papercraft figure, folded and layered colored paper, diorama photography. The character is a chubby paper to-go coffee cup with a domed lid and a cardboard sleeve, reimagined as a soft, chunky, rounded toy with simplified forms, made of folded colored paper with crisp creases and layered paper edges, in ivory white (#fbf7ef), with details in terracotta (#a8774a). Its tiny face sits directly on the body, no separate face panel. It has two happy closed eyes drawn as small upward arcs, a small open D-shaped smile with a dark inside and a little pink tongue, and soft blush on the cheeks. The face is small and simple, with no eyebrows, no nose and no teeth. It has tiny round nub arms. It wears a plump bow tie in tomato red (#e5483b). It waves happily with one arm raised. Personality: A cheerful paper to-go coffee cup who shows up first on Monday and makes everyone smile. Scene: a soft, clean studio backdrop in warm cream (#f1e7da), seamless, with a soft contact shadow. Lighting and camera: large soft key light from the upper left, gentle fill, subtle ambient occlusion, shallow depth of field; one character, centered, full body, front three-quarter view, eye level, square 1:1 frame with comfortable margin. Make it charming and original, not a copy of any existing mascot, brand character or movie toy. No text, no letters, no logos, no symbols or emblems, no watermark.
+
+Avoid: text, letters, logo, watermark, signature, realistic human, realistic animal anatomy, eyebrows, teeth, fingers, long neck, thin limbs, flat 2D, outline cartoon, multiple characters, cropped, scary, creepy, horror
+</pre>
+<h2>Spec</h2><pre>{
+  &quot;version&quot;: 2,
+  &quot;id&quot;: &quot;mood-coffee-cup&quot;,
+  &quot;name&quot;: &quot;Cafezinho&quot;,
+  &quot;brief&quot;: &quot;A cheerful paper to-go coffee cup who shows up first on Monday and makes everyone smile.&quot;,
+  &quot;subject&quot;: {
+    &quot;kind&quot;: &quot;custom&quot;,
+    &quot;label&quot;: &quot;to-go coffee cup&quot;,
+    &quot;description&quot;: &quot;a chubby paper to-go coffee cup with a domed lid and a cardboard sleeve&quot;,
+    &quot;path&quot;: &quot;M158.3 195.9Q156 170 182 170L330 170Q356 170 353.7 195.9L334.3 414.1Q332 440 306 440L206 440Q180 440 177.7 414.1ZM164 128H348Q372 128 372 152V156Q372 180 348 180H164Q140 180 140 156V152Q140 128 164 128ZM212 102H300Q316 102 316 118V122Q316 138 300 138H212Q196 138 196 122V118Q196 102 212 102Z&quot;,
+    &quot;accentPath&quot;: &quot;M170.9 330Q170 318 182 318L330 318Q342 318 341.1 330L336.9 382Q336 394 324 394L188 394Q176 394 175.1 382ZM164 128H348Q372 128 372 152V156Q372 180 348 180H164Q140 180 140 156V152Q140 128 164 128ZM212 102H300Q316 102 316 118V122Q316 138 300 138H212Q196 138 196 122V118Q196 102 212 102Z&quot;,
+    &quot;face&quot;: {
+      &quot;x&quot;: 256,
+      &quot;y&quot;: 250,
+      &quot;w&quot;: 170,
+      &quot;h&quot;: 96
+    },
+    &quot;builtInLegs&quot;: true
+  },
+  &quot;material&quot;: &quot;paper&quot;,
+  &quot;colors&quot;: {
+    &quot;body&quot;: &quot;#fbf7ef&quot;,
+    &quot;accent&quot;: &quot;#a8774a&quot;
+  },
+  &quot;face&quot;: {
+    &quot;style&quot;: &quot;open&quot;,
+    &quot;eyes&quot;: &quot;happy&quot;,
+    &quot;mouth&quot;: &quot;open&quot;,
+    &quot;blush&quot;: true
+  },
+  &quot;limbs&quot;: &quot;nubs&quot;,
+  &quot;gadgets&quot;: [
+    {
+      &quot;kind&quot;: &quot;bowtie&quot;,
+      &quot;color&quot;: &quot;#e5483b&quot;
+    }
+  ],
+  &quot;pose&quot;: &quot;wave&quot;,
+  &quot;scene&quot;: {
+    &quot;background&quot;: &quot;#f1e7da&quot;
+  }
+}</pre>
+</body></html>

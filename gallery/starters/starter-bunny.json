@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "id": "starter-bunny",
+  "name": "Bun",
+  "subject": {
+    "kind": "bean"
+  },
+  "material": "knit",
+  "colors": {
+    "body": "#f4a6b8"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "stitch",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "stubby",
+  "gadgets": [
+    {
+      "kind": "bunny-ears",
+      "color": "#f4a6b8"
+    },
+    {
+      "kind": "heart",
+      "color": "#ff4f7b"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#fff0f4"
+  }
+}

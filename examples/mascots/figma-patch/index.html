@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patch</title>
+<style>
+:root{--bg:#f4f2f7;--ink:#221c2a;--muted:#6c6477;--card:#fff;--line:#e2dde9}
+@media (prefers-color-scheme:dark){:root{--bg:#15121a;--ink:#f2eef7;--muted:#a59db0;--card:#1e1a25;--line:#322b3c}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif;padding:24px max(16px,env(safe-area-inset-left))}
+h1{font-size:28px;margin:0 0 4px}p{color:var(--muted);margin:0 0 20px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+figure img{display:block;width:100%;aspect-ratio:1}figcaption{padding:6px 10px;font-size:13px;color:var(--muted)}
+.hero{max-width:420px;margin-bottom:16px}
+pre{white-space:pre-wrap;word-break:break-word;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:12.5px}
+</style></head><body>
+<h1>Patch</h1><p>A playful maker who sketches on everything, including the napkins.</p>
+<figure class="hero"><img src="render.webp" alt="Rendered Patch"><figcaption>render</figcaption></figure><div class="grid"><figure><img src="idle.svg" alt="Patch, idle"><figcaption>idle</figcaption></figure><figure><img src="happy.svg" alt="Patch, happy"><figcaption>happy</figcaption></figure><figure><img src="wave.svg" alt="Patch, wave"><figcaption>wave</figcaption></figure><figure><img src="think.svg" alt="Patch, thinking"><figcaption>thinking</figcaption></figure><figure><img src="celebrate.svg" alt="Patch, celebrate"><figcaption>celebrate</figcaption></figure><figure><img src="preview.svg" alt="Patch, static"><figcaption>static</figcaption></figure></div>
+<h2>Image prompt</h2><pre>A high-end 3D render of an original cute character named &quot;Patch&quot;: a stop-motion claymation character, handmade plasticine, warm practical lighting. The character is a squat, wide, soft mound-shaped body, low and round like a beanbag, reimagined as a soft, chunky, rounded toy with simplified forms, sculpted from matte modelling clay with subtle fingerprints and soft tool marks, in electric purple (#a259ff). Its tiny face sits directly on the body, no separate face panel. It has one bead eye and one winking eye drawn as an upward arc, a small open D-shaped smile with a dark inside and a little pink tongue, and soft blush on the cheeks. The face is small and simple, with no eyebrows, no nose and no teeth. It has short, thick, rounded stubby arms without fingers and two short stubby legs. It wears a baseball cap with the visor turned slightly to the side in tomato red (#f24e1e) with coral (#ff7262) accents. It hugs a paintbrush in cyan (#1abcfe) with emerald (#0acf83) accents against its belly. Personality: A playful maker who sketches on everything, including the napkins. Scene: a soft, clean studio backdrop in snow white (#f5f2ff), seamless, with a soft contact shadow. Lighting and camera: large soft key light from the upper left, gentle fill, subtle ambient occlusion, shallow depth of field; one character, centered, full body, front three-quarter view, eye level, square 1:1 frame with comfortable margin. Make it charming and original, not a copy of any existing mascot, brand character or movie toy. No text, no letters, no logos, no symbols or emblems, no watermark.
+
+Avoid: text, letters, logo, watermark, signature, realistic human, realistic animal anatomy, eyebrows, teeth, fingers, long neck, thin limbs, flat 2D, outline cartoon, multiple characters, cropped, scary, creepy, horror
+</pre>
+<h2>Spec</h2><pre>{
+  &quot;version&quot;: 2,
+  &quot;id&quot;: &quot;figma-patch&quot;,
+  &quot;name&quot;: &quot;Patch&quot;,
+  &quot;brief&quot;: &quot;A playful maker who sketches on everything, including the napkins.&quot;,
+  &quot;subject&quot;: {
+    &quot;kind&quot;: &quot;blob&quot;
+  },
+  &quot;material&quot;: &quot;clay&quot;,
+  &quot;colors&quot;: {
+    &quot;body&quot;: &quot;#a259ff&quot;
+  },
+  &quot;face&quot;: {
+    &quot;style&quot;: &quot;open&quot;,
+    &quot;eyes&quot;: &quot;wink&quot;,
+    &quot;mouth&quot;: &quot;open&quot;,
+    &quot;blush&quot;: true
+  },
+  &quot;limbs&quot;: &quot;stubby&quot;,
+  &quot;gadgets&quot;: [
+    {
+      &quot;kind&quot;: &quot;cap&quot;,
+      &quot;color&quot;: &quot;#f24e1e&quot;,
+      &quot;accent&quot;: &quot;#ff7262&quot;
+    },
+    {
+      &quot;kind&quot;: &quot;paintbrush&quot;,
+      &quot;color&quot;: &quot;#1abcfe&quot;,
+      &quot;accent&quot;: &quot;#0acf83&quot;
+    }
+  ],
+  &quot;pose&quot;: &quot;hold&quot;,
+  &quot;scene&quot;: {
+    &quot;background&quot;: &quot;#f5f2ff&quot;
+  }
+}</pre>
+</body></html>

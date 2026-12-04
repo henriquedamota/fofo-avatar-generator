@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "id": "showcase-dragon",
+  "name": "Brasa",
+  "brief": "A brave little medieval dragon who guards the bedtime stories of a castle library and only breathes warm cocoa steam.",
+  "subject": {
+    "kind": "dragon"
+  },
+  "material": "felt",
+  "colors": {
+    "body": "#3fae5a",
+    "accent": "#f5c542"
+  },
+  "pattern": {
+    "kind": "scales",
+    "color": "#2e8a47"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "big",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "stubby",
+  "gadgets": [
+    {
+      "kind": "crown",
+      "color": "#f5c542",
+      "accent": "#e5483b"
+    },
+    {
+      "kind": "book",
+      "color": "#8c5a3c",
+      "accent": "#f6efe2"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#efe8f6",
+    "glow": "#ffd166"
+  }
+}

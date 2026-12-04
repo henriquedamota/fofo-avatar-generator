@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "id": "showcase-car",
+  "name": "Vrum",
+  "brief": "A chubby toy car with cool sunglasses who makes every errand feel like a road trip.",
+  "subject": {
+    "kind": "car"
+  },
+  "material": "plastic",
+  "colors": {
+    "body": "#e5483b",
+    "accent": "#cfe6fa"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "big",
+    "mouth": "open",
+    "blush": true
+  },
+  "limbs": "wheels",
+  "gadgets": [
+    {
+      "kind": "sunglasses",
+      "color": "#1d1d24"
+    }
+  ],
+  "pose": "rest",
+  "scene": {
+    "background": "#fff4e6"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "id": "showcase-unicorn",
+  "name": "Aurum",
+  "brief": "A golden unicorn trophy-toy, gentle and a little vain about its shine, who celebrates every small win.",
+  "subject": {
+    "kind": "unicorn"
+  },
+  "material": "metal",
+  "colors": {
+    "body": "#e9b949",
+    "accent": "#fff3c4"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "happy",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "none",
+  "gadgets": [
+    {
+      "kind": "flower-crown",
+      "color": "#ff8fab",
+      "accent": "#fff3c4"
+    }
+  ],
+  "pose": "rest",
+  "scene": {
+    "background": "#fdf3e1",
+    "glow": "#ffd166"
+  }
+}

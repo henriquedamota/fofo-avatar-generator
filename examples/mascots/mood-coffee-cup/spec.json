@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "id": "mood-coffee-cup",
+  "name": "Cafezinho",
+  "brief": "A cheerful paper to-go coffee cup who shows up first on Monday and makes everyone smile.",
+  "subject": {
+    "kind": "custom",
+    "label": "to-go coffee cup",
+    "description": "a chubby paper to-go coffee cup with a domed lid and a cardboard sleeve",
+    "path": "M158.3 195.9Q156 170 182 170L330 170Q356 170 353.7 195.9L334.3 414.1Q332 440 306 440L206 440Q180 440 177.7 414.1ZM164 128H348Q372 128 372 152V156Q372 180 348 180H164Q140 180 140 156V152Q140 128 164 128ZM212 102H300Q316 102 316 118V122Q316 138 300 138H212Q196 138 196 122V118Q196 102 212 102Z",
+    "accentPath": "M170.9 330Q170 318 182 318L330 318Q342 318 341.1 330L336.9 382Q336 394 324 394L188 394Q176 394 175.1 382ZM164 128H348Q372 128 372 152V156Q372 180 348 180H164Q140 180 140 156V152Q140 128 164 128ZM212 102H300Q316 102 316 118V122Q316 138 300 138H212Q196 138 196 122V118Q196 102 212 102Z",
+    "face": {
+      "x": 256,
+      "y": 250,
+      "w": 170,
+      "h": 96
+    },
+    "builtInLegs": true
+  },
+  "material": "paper",
+  "colors": {
+    "body": "#fbf7ef",
+    "accent": "#a8774a"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "happy",
+    "mouth": "open",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "bowtie",
+      "color": "#e5483b"
+    }
+  ],
+  "pose": "wave",
+  "scene": {
+    "background": "#f1e7da"
+  }
+}

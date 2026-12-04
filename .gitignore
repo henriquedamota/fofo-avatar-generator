@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.work/
+.env
+.env.*
+.DS_Store
+# Never commit third-party reference imagery
+research/
+site/lib/
+site/gallery.json
+site/renders/
+site/svg/
+site/brand.html
+site/mascots/
+out/
+site/moodboard.html

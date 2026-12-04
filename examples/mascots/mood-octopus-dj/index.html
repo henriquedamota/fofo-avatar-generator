@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polvo</title>
+<style>
+:root{--bg:#f4f2f7;--ink:#221c2a;--muted:#6c6477;--card:#fff;--line:#e2dde9}
+@media (prefers-color-scheme:dark){:root{--bg:#15121a;--ink:#f2eef7;--muted:#a59db0;--card:#1e1a25;--line:#322b3c}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif;padding:24px max(16px,env(safe-area-inset-left))}
+h1{font-size:28px;margin:0 0 4px}p{color:var(--muted);margin:0 0 20px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+figure img{display:block;width:100%;aspect-ratio:1}figcaption{padding:6px 10px;font-size:13px;color:var(--muted)}
+.hero{max-width:420px;margin-bottom:16px}
+pre{white-space:pre-wrap;word-break:break-word;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:12.5px}
+</style></head><body>
+<h1>Polvo</h1><p>A crochet octopus DJ who mixes eight playlists at once and never misses a beat.</p>
+<figure class="hero"><img src="render.webp" alt="Rendered Polvo"><figcaption>render</figcaption></figure><div class="grid"><figure><img src="idle.svg" alt="Polvo, idle"><figcaption>idle</figcaption></figure><figure><img src="happy.svg" alt="Polvo, happy"><figcaption>happy</figcaption></figure><figure><img src="wave.svg" alt="Polvo, wave"><figcaption>wave</figcaption></figure><figure><img src="think.svg" alt="Polvo, thinking"><figcaption>thinking</figcaption></figure><figure><img src="celebrate.svg" alt="Polvo, celebrate"><figcaption>celebrate</figcaption></figure><figure><img src="preview.svg" alt="Polvo, static"><figcaption>static</figcaption></figure></div>
+<h2>Image prompt</h2><pre>A high-end 3D render of an original cute character named &quot;Polvo&quot;: a handmade crochet amigurumi toy photographed up close, visible yarn texture and tiny stitch details. The character is a round little octopus with a big dome head and short curly tentacles, reimagined as a soft, chunky, rounded toy with simplified forms, crocheted from chunky cotton yarn with clearly visible stitch rows, in hot pink (#ff6fa8). Its tiny face sits directly on the body, no separate face panel. It has two happy closed eyes drawn as small upward arcs, a small open D-shaped smile with a dark inside and a little pink tongue, and soft blush on the cheeks. The face is small and simple, with no eyebrows, no nose and no teeth. It wears oversized over-ear headphones in midnight violet (#2b2d42) with cyan (#36c5f0) accents. It stands calmly, at rest. Personality: A crochet octopus DJ who mixes eight playlists at once and never misses a beat. Scene: a soft, clean studio backdrop in ivory white (#fdeef4), seamless, with a soft contact shadow. Lighting and camera: large soft key light from the upper left, gentle fill, subtle ambient occlusion, shallow depth of field; one character, centered, full body, front three-quarter view, eye level, square 1:1 frame with comfortable margin. Make it charming and original, not a copy of any existing mascot, brand character or movie toy. No text, no letters, no logos, no symbols or emblems, no watermark.
+
+Avoid: text, letters, logo, watermark, signature, realistic human, realistic animal anatomy, eyebrows, teeth, fingers, long neck, thin limbs, flat 2D, outline cartoon, multiple characters, cropped, scary, creepy, horror
+</pre>
+<h2>Spec</h2><pre>{
+  &quot;version&quot;: 2,
+  &quot;id&quot;: &quot;mood-octopus-dj&quot;,
+  &quot;name&quot;: &quot;Polvo&quot;,
+  &quot;brief&quot;: &quot;A crochet octopus DJ who mixes eight playlists at once and never misses a beat.&quot;,
+  &quot;subject&quot;: {
+    &quot;kind&quot;: &quot;octopus&quot;
+  },
+  &quot;material&quot;: &quot;knit&quot;,
+  &quot;colors&quot;: {
+    &quot;body&quot;: &quot;#ff6fa8&quot;
+  },
+  &quot;face&quot;: {
+    &quot;style&quot;: &quot;open&quot;,
+    &quot;eyes&quot;: &quot;happy&quot;,
+    &quot;mouth&quot;: &quot;open&quot;,
+    &quot;blush&quot;: true
+  },
+  &quot;limbs&quot;: &quot;none&quot;,
+  &quot;gadgets&quot;: [
+    {
+      &quot;kind&quot;: &quot;headphones&quot;,
+      &quot;color&quot;: &quot;#2b2d42&quot;,
+      &quot;accent&quot;: &quot;#36c5f0&quot;
+    }
+  ],
+  &quot;pose&quot;: &quot;rest&quot;,
+  &quot;scene&quot;: {
+    &quot;background&quot;: &quot;#fdeef4&quot;
+  }
+}</pre>
+</body></html>

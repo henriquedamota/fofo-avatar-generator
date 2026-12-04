@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "id": "mood-donut-party",
+  "name": "Rosquinha",
+  "brief": "A squishy foam donut who turns any Tuesday into a party.",
+  "subject": {
+    "kind": "donut"
+  },
+  "material": "foam",
+  "colors": {
+    "body": "#e8b06a",
+    "accent": "#ff8fc8"
+  },
+  "pattern": {
+    "kind": "dots",
+    "color": "#ffffff"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "happy",
+    "mouth": "open",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "party-hat",
+      "color": "#36c5f0",
+      "accent": "#ffd166"
+    }
+  ],
+  "pose": "wave",
+  "scene": {
+    "background": "#fff0f6"
+  }
+}

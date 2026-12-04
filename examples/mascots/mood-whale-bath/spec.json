@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "id": "mood-whale-bath",
+  "name": "Bolha",
+  "brief": "A rubber bath-toy whale who makes bubbles and bedtime baths feel like the ocean.",
+  "subject": {
+    "kind": "whale"
+  },
+  "material": "rubber",
+  "colors": {
+    "body": "#4f8ff7",
+    "accent": "#dceaff"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "happy",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "none",
+  "gadgets": [
+    {
+      "kind": "crown",
+      "color": "#ffd166",
+      "accent": "#ff5996"
+    }
+  ],
+  "pose": "rest",
+  "scene": {
+    "background": "#e4f3ff"
+  }
+}

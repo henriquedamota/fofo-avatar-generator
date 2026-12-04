@@ -1,0 +1,54 @@
+{
+  "name": "fofo-avatar-generator",
+  "version": "0.2.0",
+  "description": "Soft collectible mascots of anything from one JSON spec: vector preview, animated SVG states and an image-prompt compiler.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "docs",
+    "skills"
+  ],
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "make": "node scripts/make.ts",
+    "catalog": "node scripts/check-catalog.ts && node scripts/catalog-doc.ts",
+    "gallery": "node scripts/make.ts gallery/*/*.json --out examples/mascots --strict",
+    "site": "npm run build && npm run gallery && node scripts/build-site.ts",
+    "check": "npm run typecheck && npm test && node scripts/check-catalog.ts && node scripts/catalog-doc.ts --check && npm run gallery && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/henriquedamota/fofo-avatar-generator.git"
+  },
+  "homepage": "https://github.com/henriquedamota/fofo-avatar-generator#readme",
+  "bugs": {
+    "url": "https://github.com/henriquedamota/fofo-avatar-generator/issues"
+  },
+  "author": "Henrique da Mota",
+  "keywords": [
+    "mascot",
+    "avatar",
+    "character",
+    "svg",
+    "animation",
+    "3d",
+    "prompt",
+    "ai",
+    "generator"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "id": "spotify-groove",
+  "name": "Groove",
+  "brief": "Always humming something; has a playlist for every mood.",
+  "subject": {
+    "kind": "drop"
+  },
+  "material": "gel",
+  "colors": {
+    "body": "#1db954"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "happy",
+    "mouth": "open",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "headphones",
+      "color": "#191414",
+      "accent": "#1ed760"
+    }
+  ],
+  "pose": "wave",
+  "scene": {
+    "background": "#121212",
+    "glow": "#1ed760"
+  }
+}

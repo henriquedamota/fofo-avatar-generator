@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "id": "mood-fox-explorer",
+  "name": "Trilha",
+  "brief": "A shaggy little fox explorer who lights the way on night hikes.",
+  "subject": {
+    "kind": "fox"
+  },
+  "material": "shaggy",
+  "colors": {
+    "body": "#f07f2e",
+    "accent": "#fff1e0"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "bead",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "stubby",
+  "gadgets": [
+    {
+      "kind": "backpack",
+      "color": "#2e5e3e",
+      "accent": "#ffd166"
+    },
+    {
+      "kind": "lantern",
+      "color": "#2b2630",
+      "accent": "#ffb53d"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#1d2a24",
+    "glow": "#ffb53d"
+  }
+}

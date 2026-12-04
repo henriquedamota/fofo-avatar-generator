@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "id": "canva-doodle",
+  "name": "Doodle",
+  "brief": "Bubbly and generous; turns any idea into something lovely in minutes.",
+  "subject": {
+    "kind": "star"
+  },
+  "material": "vinyl",
+  "colors": {
+    "body": "#00c4cc"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "big",
+    "mouth": "open",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "beret",
+      "color": "#7d2ae8"
+    }
+  ],
+  "pose": "wave",
+  "scene": {
+    "background": "#f0f6ff"
+  }
+}

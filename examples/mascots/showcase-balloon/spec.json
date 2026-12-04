@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "id": "showcase-balloon",
+  "name": "Céu",
+  "brief": "A cheerful little hot-air balloon who floats ahead of the trip and finds the best views first.",
+  "subject": {
+    "kind": "custom",
+    "label": "hot-air balloon",
+    "description": "a chubby hot-air balloon with a contrasting top cap and a little woven basket hanging below",
+    "path": "M256 40C352 40 406 110 406 196C406 270 352 318 316 352L196 352C160 318 106 270 106 196C106 110 160 40 256 40ZM218 340H294Q306 340 306 352V358Q306 370 294 370H218Q206 370 206 358V352Q206 340 218 340ZM222.8 364.3L230.8 396.3A7 7 0 0 1 217.2 399.7L209.2 367.7A7 7 0 0 1 222.8 364.3ZM302.8 367.7L294.8 399.7A7 7 0 0 1 281.2 396.3L289.2 364.3A7 7 0 0 1 302.8 367.7ZM216 392H296Q314 392 314 410V430Q314 448 296 448H216Q198 448 198 430V410Q198 392 216 392Z",
+    "accentPath": "M216 392H296Q314 392 314 410V430Q314 448 296 448H216Q198 448 198 430V410Q198 392 216 392ZM218 340H294Q306 340 306 352V358Q306 370 294 370H218Q206 370 206 358V352Q206 340 218 340ZM180 72C212 46 300 46 332 72C300 88 212 88 180 72Z",
+    "face": {
+      "x": 256,
+      "y": 196,
+      "w": 180,
+      "h": 110
+    },
+    "builtInLegs": true
+  },
+  "material": "paper",
+  "colors": {
+    "body": "#ff7a59",
+    "accent": "#ffd166"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "happy",
+    "mouth": "open",
+    "blush": true
+  },
+  "limbs": "none",
+  "pose": "rest",
+  "scene": {
+    "background": "#e6f2ff"
+  }
+}

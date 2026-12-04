@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "id": "mood-bulb-scholar",
+  "name": "Ideia",
+  "brief": "A glass light bulb graduate who glows brighter with every lesson learned.",
+  "subject": {
+    "kind": "light-bulb"
+  },
+  "material": "glass",
+  "colors": {
+    "body": "#ffe27a",
+    "accent": "#b8bcc2"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "big",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "graduation-cap",
+      "color": "#1f2a5c",
+      "accent": "#ffd166"
+    }
+  ],
+  "pose": "rest",
+  "scene": {
+    "background": "#16182b",
+    "glow": "#ffe27a"
+  }
+}

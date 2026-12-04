@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "id": "mood-cactus-cowboy",
+  "name": "Mandacaru",
+  "brief": "A clay cactus cowboy from the sertão, sunny, laid-back and impossible to rush.",
+  "subject": {
+    "kind": "cactus"
+  },
+  "material": "clay",
+  "colors": {
+    "body": "#4caf6a",
+    "accent": "#d9692f"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "wink",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "cowboy",
+      "color": "#c98b4a",
+      "accent": "#5a3a28"
+    },
+    {
+      "kind": "sunglasses",
+      "color": "#1d1d24"
+    }
+  ],
+  "pose": "rest",
+  "scene": {
+    "background": "#fbeed9"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "id": "mood-moon-sleep",
+  "name": "Soninho",
+  "brief": "A velvet crescent moon in a nightcap who hums you to sleep.",
+  "subject": {
+    "kind": "moon"
+  },
+  "material": "velvet",
+  "colors": {
+    "body": "#ffd98a"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "calm",
+    "mouth": "none",
+    "blush": true
+  },
+  "limbs": "none",
+  "gadgets": [
+    {
+      "kind": "winter-hat",
+      "color": "#5b3fd6",
+      "accent": "#ffffff"
+    }
+  ],
+  "pose": "rest",
+  "scene": {
+    "background": "#141633",
+    "glow": "#8b93ff"
+  }
+}

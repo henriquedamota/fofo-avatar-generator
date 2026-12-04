@@ -1,0 +1,12 @@
+export * from './types.ts';
+export { validateMascot, normalizeHex, facePoints, MAX_GADGETS } from './validate.ts';
+export { renderMascotSvg, type SvgOptions } from './render-svg.ts';
+export { renderAnimatedSvg } from './animate.ts';
+export { compileImagePrompt, type ImagePrompt } from './prompt.ts';
+export { distinctiveness, isGenericCream, MIN_DISTINCT_TRAITS, type Distinctiveness } from './distinctiveness.ts';
+export { colorName, contrast } from './color.ts';
+export { SUBJECT_LIST, SUBJECTS } from './catalog/subjects/index.ts';
+export { GADGET_LIST, GADGETS } from './catalog/gadgets/index.ts';
+export { MATERIALS } from './catalog/materials.ts';
+export { buildFrame, resolveSubject } from './frame.ts';
+export type { SubjectDef, GadgetDef, Anchors } from './catalog/types.ts';

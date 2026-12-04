@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "id": "mood-owl-reader",
+  "name": "Sábia",
+  "brief": "A wool owl librarian with round glasses who always has the perfect book for you.",
+  "subject": {
+    "kind": "owl"
+  },
+  "material": "wool",
+  "colors": {
+    "body": "#c98b4a",
+    "accent": "#f6e7cf"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "calm",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "wings",
+  "gadgets": [
+    {
+      "kind": "glasses",
+      "color": "#5a3a28"
+    },
+    {
+      "kind": "book",
+      "color": "#2e5e3e",
+      "accent": "#f6efe2"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#f3ece2"
+  }
+}

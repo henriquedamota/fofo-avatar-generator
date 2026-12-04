@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "id": "showcase-tablet",
+  "name": "Tab",
+  "brief": "A smart little tablet who loves charts, reading glasses on, always ready with the answer.",
+  "subject": {
+    "kind": "tablet"
+  },
+  "material": "vinyl",
+  "colors": {
+    "body": "#7cc3f0",
+    "accent": "#2b2d42"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "bead",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "glasses",
+      "color": "#2b2d42"
+    },
+    {
+      "kind": "chart",
+      "color": "#ffffff",
+      "accent": "#ff7a59"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#eef1fb"
+  }
+}

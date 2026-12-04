@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "id": "linear-vector",
+  "name": "Vector",
+  "brief": "Focused and fast; ships before the coffee gets cold.",
+  "subject": {
+    "kind": "bean"
+  },
+  "material": "vinyl",
+  "colors": {
+    "body": "#5e6ad2"
+  },
+  "face": {
+    "style": "visor",
+    "panel": "#151826",
+    "eyes": "pixel",
+    "mouth": "none",
+    "blush": false
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "antenna",
+      "color": "#3d3a44",
+      "accent": "#8b93ff"
+    }
+  ],
+  "pose": "wave",
+  "scene": {
+    "background": "#0f1017",
+    "glow": "#8b93ff"
+  }
+}

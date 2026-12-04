@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "id": "mood-bakery-shop",
+  "name": "Padoca",
+  "brief": "A painted wooden corner bakery who smells like fresh bread and says good morning to the whole street.",
+  "subject": {
+    "kind": "shop"
+  },
+  "material": "wood",
+  "colors": {
+    "body": "#f6e3c6",
+    "accent": "#e5483b"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "happy",
+    "mouth": "open",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "chef-hat",
+      "color": "#ffffff"
+    },
+    {
+      "kind": "gift",
+      "color": "#e5483b",
+      "accent": "#ffd166"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#fff4e8"
+  }
+}

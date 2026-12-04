@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fofo Playground</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+  /* Layout: a three-pane workbench (presets + JSON | live preview | prompt) that stacks on phones. */
+  :root {
+    --bg: #f6f3ef; --panel: #fffdfa; --ink: #241f2b; --muted: #6d6574; --line: #e6dfd7;
+    --accent: #6b4de6; --ok: #1f8a5b; --warn: #b26a00; --err: #c23b3b;
+    --display: 'Fredoka', 'Avenir Next Rounded', system-ui, sans-serif;
+    --body: 'Nunito Sans', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --bg: #17141c; --panel: #201c27; --ink: #f1ecf6; --muted: #a79fb2; --line: #332c3d; --accent: #9d86ff;
+    --ok: #4cc38a; --warn: #f0a640; --err: #ff7a7a; color-scheme: dark; } }
+  :root[data-theme="dark"] { --bg: #17141c; --panel: #201c27; --ink: #f1ecf6; --muted: #a79fb2; --line: #332c3d;
+    --accent: #9d86ff; --ok: #4cc38a; --warn: #f0a640; --err: #ff7a7a; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--body);
+    padding: 20px max(16px, env(safe-area-inset-right, 0px)) 32px max(16px, env(safe-area-inset-left, 0px)); }
+  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin-bottom: 16px; }
+  h1 { font: 600 28px/1.1 var(--display); margin: 0; }
+  header p { margin: 0; color: var(--muted); }
+  main { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+  @media (max-width: 1000px) { main { grid-template-columns: minmax(0, 1fr); } }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 16px; min-width: 0;
+    display: flex; flex-direction: column; gap: 12px; }
+  h2 { font: 600 15px/1.2 var(--display); margin: 0; letter-spacing: 0.02em; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 999px;
+    padding: 4px 10px; font: 600 13px var(--body); cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .chip:focus-visible, button:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  textarea { width: 100%; min-height: 420px; resize: vertical; border: 1px solid var(--line); border-radius: 12px;
+    background: var(--bg); color: var(--ink); font: 12.5px/1.5 var(--mono); padding: 12px; }
+  #preview { width: 100%; aspect-ratio: 1; max-width: 100%; border-radius: 14px; overflow: hidden; background: var(--bg); }
+  #preview svg { width: 100%; height: 100%; display: block; }
+  #render img { width: 100%; border-radius: 14px; display: block; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; }
+  button.act { border: 0; border-radius: 10px; padding: 8px 12px; background: var(--accent); color: #fff; font: 700 13px var(--body); cursor: pointer; }
+  button.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+  #status { font-size: 13px; margin: 0; padding-left: 18px; }
+  #status li.err { color: var(--err); } #status li.warn { color: var(--warn); } #status li.ok { color: var(--ok); list-style: none; margin-left: -18px; }
+  pre { margin: 0; white-space: pre-wrap; word-break: break-word; font: 12.5px/1.55 var(--mono); color: var(--ink);
+    background: var(--bg); border-radius: 12px; padding: 12px; max-height: 360px; overflow: auto; }
+  .hint { color: var(--muted); font-size: 13px; margin: 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Fofo Playground</h1>
+  <p>Pick a mascot or edit the JSON. The animated preview and the image prompt update as you type.</p>
+</header>
+<main>
+  <section aria-labelledby="h-spec">
+    <h2 id="h-spec">Spec</h2>
+    <div class="chips" id="presets" role="group" aria-label="Gallery presets"></div>
+    <label class="hint" for="spec">Mascot spec (JSON, v1)</label>
+    <textarea id="spec" spellcheck="false"></textarea>
+  </section>
+  <section aria-labelledby="h-prev">
+    <h2 id="h-prev">Vector preview</h2>
+    <div class="chips" id="states" role="group" aria-label="Animation state"></div>
+    <div id="preview" aria-live="polite"></div>
+    <ul id="status"></ul>
+    <div class="row">
+      <button class="act" id="dl-svg" type="button">Download SVG</button>
+      <button class="act ghost" id="copy-json" type="button">Copy JSON</button>
+    </div>
+  </section>
+  <section aria-labelledby="h-prompt">
+    <h2 id="h-prompt">Image prompt</h2>
+    <pre id="prompt"></pre>
+    <div class="row">
+      <button class="act" id="copy-prompt" type="button">Copy prompt</button>
+    </div>
+    <p class="hint">Paste into ChatGPT, Gemini, Flux or Midjourney at 1:1, or run <code>node scripts/make.ts spec.json --image</code>.</p>
+    <div id="render"></div>
+  </section>
+</main>
+<script type="module">
+  import { validateMascot, renderMascotSvg, renderAnimatedSvg, compileImagePrompt, STATES } from './lib/index.js';
+
+  const $ = (id) => document.getElementById(id);
+  const editor = $('spec');
+  let gallery = [];
+  let current = null;
+  let state = 'idle';
+  for (const s of STATES) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'chip'; b.textContent = s; b.dataset.state = s;
+    b.setAttribute('aria-pressed', String(s === state));
+    b.addEventListener('click', () => {
+      state = s;
+      for (const o of $('states').children) o.setAttribute('aria-pressed', String(o.dataset.state === s));
+      if (current) $('preview').innerHTML = renderAnimatedSvg(current, state);
+    });
+    $('states').append(b);
+  }
+
+  function show(input) {
+    let parsed;
+    try { parsed = JSON.parse(input); } catch (e) {
+      return status([{ kind: 'err', text: `JSON: ${e.message}` }]);
+    }
+    const r = validateMascot(parsed);
+    if (!r.ok) return status(r.errors.map((text) => ({ kind: 'err', text })));
+    current = r.value;
+    $('preview').innerHTML = renderAnimatedSvg(r.value, state);
+    const p = compileImagePrompt(r.value);
+    $('prompt').textContent = `${p.prompt}\n\nAvoid: ${p.negative}`;
+    const img = gallery.find((g) => g.spec.id === r.value.id);
+    $('render').innerHTML = img ? `<p class="hint">Generated from this prompt:</p><img alt="AI render of ${r.value.name}" src="mascots/${r.value.id}/render.webp">` : '';
+    status([...r.warnings.map((text) => ({ kind: 'warn', text })), ...(r.warnings.length ? [] : [{ kind: 'ok', text: 'Valid spec' }])]);
+  }
+
+  function status(items) {
+    $('status').replaceChildren(...items.map(({ kind, text }) => {
+      const li = document.createElement('li'); li.className = kind; li.textContent = text; return li;
+    }));
+  }
+
+  function load(spec) {
+    editor.value = JSON.stringify(spec, null, 2);
+    for (const b of $('presets').children) b.setAttribute('aria-pressed', String(b.dataset.id === spec.id));
+    show(editor.value);
+  }
+
+  async function copy(text, button) {
+    try { await navigator.clipboard.writeText(text); button.textContent = 'Copied'; }
+    catch { button.textContent = 'Select and copy manually'; }
+    setTimeout(() => { button.textContent = button.dataset.label; }, 1400);
+  }
+
+  for (const b of document.querySelectorAll('button.act')) b.dataset.label = b.textContent;
+  editor.addEventListener('input', () => show(editor.value));
+  $('copy-prompt').addEventListener('click', (e) => copy($('prompt').textContent, e.currentTarget));
+  $('copy-json').addEventListener('click', (e) => copy(editor.value, e.currentTarget));
+  $('dl-svg').addEventListener('click', () => {
+    if (!current) return;
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([renderMascotSvg(current)], { type: 'image/svg+xml' }));
+    a.download = `${current.id}.svg`; a.click(); URL.revokeObjectURL(a.href);
+  });
+
+  gallery = await fetch('gallery.json').then((r) => r.json());
+  for (const { spec } of gallery) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'chip'; b.dataset.id = spec.id; b.textContent = spec.name;
+    b.addEventListener('click', () => load(spec));
+    $('presets').append(b);
+  }
+  load(gallery[0].spec);
+</script>
+</body>
+</html>

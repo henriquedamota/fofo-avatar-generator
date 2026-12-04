@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "id": "mood-mushroom-fairy",
+  "name": "Cogu",
+  "brief": "A needle-felted mushroom fairy who guards the little secrets of the forest floor.",
+  "subject": {
+    "kind": "mushroom"
+  },
+  "material": "felt",
+  "colors": {
+    "body": "#e5483b",
+    "accent": "#fbf3e4"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "big",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "fairy-wings",
+      "color": "#cfe6fa",
+      "accent": "#ffffff"
+    },
+    {
+      "kind": "wand",
+      "color": "#ffd166"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#eef6ea"
+  }
+}

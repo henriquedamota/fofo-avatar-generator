@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "id": "starter-jelly",
+  "name": "Jelly",
+  "subject": {
+    "kind": "blob"
+  },
+  "material": "gel",
+  "colors": {
+    "body": "#7cc3f0"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "bead",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "none",
+  "gadgets": [
+    {
+      "kind": "crown",
+      "color": "#f5c542",
+      "accent": "#ff5996"
+    }
+  ],
+  "pose": "rest",
+  "scene": {
+    "background": "#eaf6ff"
+  }
+}
