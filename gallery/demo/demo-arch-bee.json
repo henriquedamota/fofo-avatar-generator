@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "id": "demo-arch-bee",
+  "name": "Zum",
+  "brief": "A clay bumblebee for a to-do app who loves ticking boxes and proudly shows how much got done today.",
+  "subject": {
+    "kind": "bee"
+  },
+  "material": "clay",
+  "colors": {
+    "body": "#f5c542",
+    "accent": "#2b2d42"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "happy",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "stubby",
+  "gadgets": [
+    {
+      "kind": "headband",
+      "color": "#e5483b"
+    },
+    {
+      "kind": "chart",
+      "color": "#ffffff",
+      "accent": "#3fae5a"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#fff6dc"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "id": "demo-arch-owl",
+  "name": "Lumi",
+  "brief": "A plum felt owl for a language-learning app who listens closely and repeats new words with you.",
+  "subject": {
+    "kind": "owl"
+  },
+  "material": "felt",
+  "colors": {
+    "body": "#7a4fa0",
+    "accent": "#f5c542"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "wink",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "wings",
+  "gadgets": [
+    {
+      "kind": "headphones",
+      "color": "#f5c542",
+      "accent": "#2b2d42"
+    },
+    {
+      "kind": "scarf",
+      "color": "#ff8f6b"
+    }
+  ],
+  "pose": "wave",
+  "scene": {
+    "background": "#f1ebf7"
+  }
+}

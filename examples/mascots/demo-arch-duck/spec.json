@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "id": "demo-arch-duck",
+  "name": "Bug",
+  "brief": "A rubber duck for a debugging tool who listens to your code out loud and spots the bug with a magnifier.",
+  "subject": {
+    "kind": "rubber-duck"
+  },
+  "material": "rubber",
+  "colors": {
+    "body": "#ffd23f",
+    "accent": "#ff8a3d"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "bead",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "none",
+  "gadgets": [
+    {
+      "kind": "glasses",
+      "color": "#2b2d42"
+    },
+    {
+      "kind": "magnifier",
+      "color": "#2b2d42",
+      "accent": "#bfe3ff"
+    }
+  ],
+  "pose": "hold",
+  "scene": {
+    "background": "#e6f2ff"
+  }
+}

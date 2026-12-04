@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "id": "demo-brief-drop",
+  "name": "Gota",
+  "brief": "A little water drop who reminds you to water your plants, with a sprout growing on its head that perks up when you do.",
+  "subject": {
+    "kind": "drop"
+  },
+  "material": "gel",
+  "colors": {
+    "body": "#7cc3f0",
+    "accent": "#5bb86b"
+  },
+  "face": {
+    "style": "open",
+    "eyes": "happy",
+    "mouth": "smile",
+    "blush": true
+  },
+  "limbs": "nubs",
+  "gadgets": [
+    {
+      "kind": "sprout",
+      "color": "#5bb86b"
+    }
+  ],
+  "pose": "rest",
+  "scene": {
+    "background": "#eef8f0"
+  }
+}
