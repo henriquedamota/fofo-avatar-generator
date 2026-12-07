@@ -1,0 +1,1 @@
+for (const a of document.querySelectorAll('nav a')) if (location.href.split('#')[0] === a.href) a.setAttribute('aria-current','page');

@@ -3,7 +3,7 @@
 <h1 align="center">Fofo</h1>
 
 <p align="center"><strong>Soft collectible mascots of anything, from one small JSON spec.</strong><br>
-A dragon, a tablet, a soccer ball, a house, an air purifier: answer three questions and get a character, with five animated SVG states, a vector preview and a finished 3D render.</p>
+Create a character with five animated SVG states, a vector preview and a 3D render, then carry the approved design into a brand book, channel assets and a runnable campaign.</p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-8a5cf6" alt="MIT license"></a>
@@ -21,6 +21,8 @@ A dragon, a tablet, a soccer ball, a house, an air purifier: answer three questi
 </p>
 <p align="center"><sub>Those five are live, animated SVGs straight out of <code>make</code>: idle, happy, wave, think, celebrate.</sub></p>
 
+[Brand skills](#mascot-and-brand-skills) · [Órbita walkthrough](#inside-the-órbita-kit) · [Quick start](#quick-start) · [Build and verify a brand kit](#build-and-verify-a-brand-kit)
+
 ## Why Fofo
 
 - **Interview first.** The [skill](skills/generate-mascot/SKILL.md) asks at least three questions (what it is for, how it should feel, the visual rules), proposes three different directions and recommends one.
@@ -29,6 +31,42 @@ A dragon, a tablet, a soccer ball, a house, an air purifier: answer three questi
 - **Animated outputs.** Five self-contained SVG states. They are pure CSS and respect `prefers-reduced-motion`.
 - **Your own AI draws the render.** If the assistant running the skill can make images, it makes the render itself. If not, `make --image` uses whatever the machine has (a Codex/ChatGPT login, then Gemini). If neither is available, you get the prompt to use anywhere.
 - **Safe to render.** A spec is a set of choices from fixed menus plus, at most, path data that gets parsed and checked. That makes it safe to render a spec that came from a person or an LLM.
+
+## Mascot and brand skills
+
+Start with the decision you need to make. If you already have an approved character, give the assistant its spec, render and palette so the next pieces keep its proportions and colors.
+
+| What you want to do | Skill | What you get |
+| --- | --- | --- |
+| Find a character for a new brief | [generate-mascot](skills/generate-mascot/SKILL.md) | An interview, three directions to choose from, a validated spec, a vector preview, five animated states and a render when image generation is available. |
+| Decide how the character belongs in a brand | [direct-mascot-brand](skills/direct-mascot-brand/SKILL.md) | An editable moodboard that puts material, lighting, gesture and typography next to a real channel application. |
+| Make a particular pose or channel asset | [produce-mascot-assets](skills/produce-mascot-assets/SKILL.md) | Poses derived from the approved render, plus channel-sized files and editable compositions for uses such as a WhatsApp avatar or an Instagram story. |
+| Hand a brand system to another designer | [build-mascot-brand-kit](skills/build-mascot-brand-kit/SKILL.md) | A moodboard and brand book in HTML and PDF. For a complete kit, the skill also coordinates the applications, verifies the inventory and packages the files. |
+| Let people try the story behind a campaign | [produce-mascot-campaign](skills/produce-mascot-campaign/SKILL.md) | A case someone can repeat, carried through art direction, channel pieces and a working product interaction. The workflow checks both the successful path and recovery from errors. |
+
+The skills live in [`skills/`](skills) and are discoverable through [`.agents/skills/`](.agents/skills). For example, ask your assistant:
+
+> Use build-mascot-brand-kit with our approved mascot. Create a moodboard and brand book, show how the character behaves in our channels, and give our designer the editable files alongside the finished pieces.
+
+## Inside the Órbita kit
+
+Órbita is the mascot for VibeSociety, a community for people building with AI. Its brushed blue sphere, dark visor and single orange ring carry through 12 poses, a 21-page brand book and a campaign in Brazilian Portuguese. After cloning the repo, open `mascotes/vibe-society/kit-orbita/entrega.html` in your browser to explore the kit. The PDF and images can also be viewed directly on GitHub.
+
+[![Órbita kit organized by four tasks, with previews and links to the editable and ready-to-use versions](docs/screenshots/orbita-kit.webp)](mascotes/vibe-society/kit-orbita/entrega.html)
+
+**Find the source behind a piece.** The four tasks on the opening screen are announcing a workshop, publishing a project, applying the logo and integrating a site asset. Each card pairs a preview with its editable source and export. The full inventory below covers the brand book, moodboard, logo, mascot, social channels, templates, web, app and market panel. [Brand book (PDF)](mascotes/vibe-society/kit-orbita/brand-book.pdf) · [Moodboard](mascotes/vibe-society/kit-orbita/moodboard.png) · [Pose sheets (PDF)](mascotes/vibe-society/kit-orbita/poses/prancha.pdf)
+
+| Moodboard | Brand book, page 7 |
+| --- | --- |
+| [![Art direction board with the approved character, a material close-up and the cobalt and tangerine palette](mascotes/vibe-society/kit-orbita/moodboard.png)](mascotes/vibe-society/kit-orbita/moodboard.pdf) | [![Pose sheet comparing Órbita’s greeting and inspection gestures at the same scale](docs/screenshots/orbita-poses.webp)](mascotes/vibe-society/kit-orbita/poses/prancha.pdf) |
+
+**See the campaign across channels.** In *O primeiro teste* (“The first test”), a form contains an email address but its destination sheet stays empty. A three-shot sequence follows the discovery from a grid reflected in Órbita’s visor to the hand at the keyboard, then to the person who made the change. The same case appears in a landing page, a 12-second film, three Instagram slides and a workshop story. The photographs are AI-generated illustrations. [Film (MP4)](mascotes/vibe-society/kit-orbita/primeiro-teste/primeiro-teste.mp4) · [Carousel PNGs](mascotes/vibe-society/kit-orbita/primeiro-teste/carrossel/pecas.zip) · [Editable sources and export instructions](mascotes/vibe-society/kit-orbita/primeiro-teste/producao.md)
+
+[![Campaign landing page with the headline Uma linha chegou and Órbita beside a maker at her laptop](docs/screenshots/orbita-campaign.webp)](mascotes/vibe-society/kit-orbita/primeiro-teste/index.html)
+
+**Repeat the experiment.** Open `primeiro-teste/index.html` inside the kit and select **Repetir este teste**. Run the default field, `email`, to get zero rows. Switch to `email_contato` and run it again to get one row. You can export the observation as JSON and open it in another browser session, where the workbench reruns the case and checks the result. The pilot uses sample data and runs entirely in the browser. [Workbench source](mascotes/vibe-society/kit-orbita/primeiro-teste/repetir.html)
+
+![Workbench after the corrected field is selected, showing the input, one received row and the example email](docs/screenshots/orbita-bench.webp)
 
 ## Gallery
 
@@ -190,6 +228,27 @@ three questions ──► spec.json ──► validate ──► preview.svg
 - **Animator.** Five CSS keyframe states, scoped per mascot.
 - **Prompt compiler.** The material picks the genre (amigurumi, vinyl art toy, claymation, tin wind-up…), and each spec field always turns into the same words. That's what keeps a whole gallery consistent.
 
+## Build and verify a brand kit
+
+Run these commands from the repository root after installing the Node dependencies. The example uses Órbita's checked-in sources. For your own mascot, put a `brand.json` next to its assets and use that directory instead. The manifest connects the spec and renders to the audience, voice, typography and editable page layouts. [Manifest guide](skills/build-mascot-brand-kit/references/manifest.md) · [Órbita manifest](mascotes/vibe-society/kit-orbita/brand.json)
+
+```sh
+kit_dir=mascotes/vibe-society/kit-orbita
+npm run brand:kit -- "$kit_dir/brand.json" --moodboard
+npm run brand:kit -- "$kit_dir/brand.json" --pdf
+npm run brand:kit -- "$kit_dir/brand.json" --check
+```
+
+HTML and palette generation use Node.js. PDF export uses local Chrome or Chromium, selectable with `CHROME_BIN`. The check compares generated HTML and palette files with the current sources. Open the PDFs to review print layout. The bundled HTML also works with a system font. To reproduce the original Satoshi typography, follow the [kit’s font and production notes](mascotes/vibe-society/kit-orbita/editorial/producao.md).
+
+For a **complete delivery**, `entrega.json` maps 208 reference items across nine families to the files produced for this mascot. The audit checks the mapped files, including image formats and required dimensions. Packaging includes the campaign and other distributable files in the kit directory. Verification compares the ZIP entries and their contents against that directory. These commands require Python 3.9+ and Pillow. [Full delivery profile](skills/build-mascot-brand-kit/references/entrega-integral.md)
+
+```sh
+npm run brand:entrega -- "$kit_dir/entrega.json"
+npm run brand:entrega -- "$kit_dir/entrega.json" --pack "$kit_dir.zip"
+npm run brand:entrega -- "$kit_dir/entrega.json" --zip "$kit_dir.zip"
+```
+
 ## Playground, brand book and moodboard
 
 ```sh
@@ -204,11 +263,13 @@ The [brand book](brand/brand-book.html) covers the shared principles, the read o
 ```text
 src/            spec, validator, path geometry, renderer, animator, prompt compiler (zero runtime deps)
 src/catalog/    subjects, gadgets, materials, patterns
-scripts/        make.ts, check-catalog.ts, catalog-doc.ts, build-site.ts
+scripts/        mascot generator, brand document exporter, catalog and site builds
 gallery/        specs: showcase/, moodboard/, demo/, saas/, starters/
 examples/       mascots/<id>/ with render, animated states, prompt and sheet
-skills/         generate-mascot skill (interview → directions → spec → make → image)
-brand/          brand book and moodboard
+skills/         character design, art direction, channel assets, full kits and campaigns
+.agents/skills/ local discovery links to the five skills
+mascotes/       approved project kits, including VibeSociety’s Órbita example
+brand/          Fofo’s own brand book and moodboard
 docs/           spec, catalog, catalog contract, style DNA
 tests/          node:test suites
 ```

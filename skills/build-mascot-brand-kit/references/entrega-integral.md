@@ -1,0 +1,20 @@
+# Entrega integral de design
+
+Use o perfil `esh-design-v1` para “kit completo”, “entrega completa”, “tudo que tem no Esh” ou paridade com o projeto de referência. Um pedido isolado de moodboard, guia ou peça segue seu próprio escopo. O [catálogo versionado](esh-design-v1.json) conserva uma chave por arquivo de referência. Os nomes dos arquivos entregues, o conteúdo das cenas e os percursos devem pertencer à marca em produção.
+
+| Família | Referência e decisão de produção |
+|---|---|
+| Brand book e moodboard | Guia HTML/PDF e prancha HTML. Demonstre as famílias desenvolvidas no guia ou em um suplemento vinculado a ele e ao índice. |
+| Logo | 15 SVGs e 33 PNGs. Símbolo, nome e assinaturas horizontal e vertical em cor, fundo escuro e monocromia nas combinações do catálogo. Use a proporção própria da marca nas larguras de exportação. |
+| Mascote | Referência, ficha, prompts, 12 poses com PNG e WebP, 12 figurinhas WebP transparentes e ícone de bandeja, cinco estados SVG e prévia. Defina o uso e avalie as silhuetas e reações individualmente. |
+| Social e templates | 20 arquivos finais em sete canais, 24 composições HTML editáveis, incluindo os mestres de ícone, splash e Open Graph. Relacione cada template a sua saída e guarde um comando de reprodução. |
+| Web | Favicon SVG/ICO e três PNGs, Apple Touch, ícones de instalação, ícone com área segura, Open Graph e manifesto com os caminhos de ícones resolvidos. |
+| App | Ícone ilustrado e plano, splash, 12 tamanhos iOS, nove artefatos Android. Inclua as 15 telas navegáveis, fundamentos, componentes, mapa, índices, canvas, suporte de interação e instruções. Adapte os momentos do app ao produto. Identifique estudos de áreas futuras. |
+| Painel de mercado | Painel legível e utilizável, com público, alternativas e fontes, experiência, aquisição, validação, custos, riscos, decisões e cenários editáveis. Diferencie evidência, hipótese e métricas observadas. |
+
+1. Para iniciar uma marca nova, execute `npm run brand:entrega -- caminho/kit/entrega.json --init` com a pasta de entrega já criada. Isso gera as 208 chaves para preencher. Ao revisar uma marca, reabra o mapa existente. Use `entrega.json` com `profile: "esh-design-v1"` e um objeto `files` que associa cada chave a um caminho relativo de arquivo. Preserve a extensão de cada classe. `exclude` aceita caminhos específicos de dependências locais que não podem ser redistribuídas. Prepare uma alternativa de visualização portátil para elas. A referência religiosa e os nomes das poses do Esh são identificadores históricos; para cada chave produza um equivalente que cumpra a função na nova marca.
+2. Encaminhe produção de poses, assinaturas, canais, templates e ícones para [produce-mascot-assets](../../produce-mascot-assets/SKILL.md). No mesmo fluxo, componha o protótipo navegável e o painel, consultando as fontes da marca. Faça todas as famílias pedidas inclusive quando o canal futuro exigir um estudo.
+3. Rode `npm run brand:entrega -- caminho/kit/entrega.json`. Corrija lacunas por arquivo. Faça a crítica visual de mestres e versões pequenas, abra o kit no navegador, percorra o fluxo de onboarding e um fluxo de conteúdo, mude uma entrada no simulador e verifique a resposta. Revise texto, fontes, relações entre PNGs e editáveis e links locais.
+4. Atualize o índice de navegação e entregue o ZIP pelo comando `npm run brand:entrega -- caminho/kit/entrega.json --pack caminho/kit.zip`. Para conferir de novo, use `--zip caminho/kit.zip`. A verificação compara os arquivos distribuíveis da pasta dedicada com o conteúdo do arquivo. Mantenha rascunhos, arquivos privados e material alheio fora dessa pasta. O verificador usa Python 3 e Pillow.
+
+Complete a edição com o [piloto de campanha e a revisão de experiência](../../produce-mascot-campaign/SKILL.md). Conecte a história à ação nos canais da marca, acrescente as fontes e as peças ao pacote e verifique ambos os percursos da galeria, por tarefa e por família. Conte as 208 equivalências e o suplemento de campanha separadamente.

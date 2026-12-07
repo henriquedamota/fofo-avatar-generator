@@ -1,0 +1,117 @@
+{
+  "brand": "VibeSociety",
+  "mascotDir": "identidade/orbita",
+  "hero": "identidade/orbita/render.png",
+  "signature": "Uma comunidade para criar com IA.",
+  "essence": "Órbita observa o que alguém está construindo. O anel laranja atravessa o corpo como a órbita de Saturno e torna o personagem reconhecível até na lista de conversas.",
+  "principles": [
+    {
+      "label": "Um anel em movimento",
+      "note": "No retrato 3D, a diagonal sobe para a direita. Deixe respiro para as duas extremidades."
+    },
+    {
+      "label": "Metal que recebe luz",
+      "note": "Um reflexo amplo revela o azul escovado. O acabamento do anel é mais fosco e conserva o laranja."
+    },
+    {
+      "label": "Três pontos acesos",
+      "note": "O creme aparece nos dois olhos e no sinal do anel. O resto da esfera recebe a luz do ambiente."
+    }
+  ],
+  "references": [
+    {
+      "image": "marca/estudo-materiais.jpg",
+      "label": "Giroscópio, alumínio e vidro",
+      "note": "Estudo visual gerado para esta direção. O eixo inclinado sugere movimento em repouso."
+    },
+    {
+      "image": "marca/detalhe-anel.jpg",
+      "label": "Detalhe do Órbita aprovado",
+      "note": "Encontro do visor escuro, do anel mandarina e do ponto de luz."
+    },
+    {
+      "image": "poses/receber.webp",
+      "label": "Receber",
+      "note": "A inclinação abre a conversa."
+    },
+    {
+      "image": "poses/examinar.webp",
+      "label": "Examinar",
+      "note": "O olhar encontra o primeiro protótipo."
+    },
+    {
+      "image": "poses/ajustar.webp",
+      "label": "Ajustar",
+      "note": "O indicador busca uma marca no medidor."
+    },
+    {
+      "image": "poses/celebrar.webp",
+      "label": "Celebrar",
+      "note": "A sombra distante mostra o salto."
+    }
+  ],
+  "audience": "A comunidade reúne pessoas de diferentes áreas e níveis de experiência que querem construir com IA. Órbita recebe quem chega e abre espaço para mostrar projetos e contar o que se aprendeu nos testes.",
+  "anatomy": "No retrato, uma esfera de metal cobalto sustenta um único anel mandarina. O visor azul-marinho reúne os olhos quadrados de cantos suaves. A expressão vem dos olhos e da inclinação. Para o perfil, mantenha o rosto inteiro e as extremidades do anel dentro do círculo.",
+  "typography": "A identidade da VibeSociety usa Satoshi. Nos posts, use o peso forte na pergunta e o regular no convite de resposta. No site, use os estilos de título e leitura do próprio portal. A mandarina acompanha o mascote; o azul continua identificando as ações da interface.",
+  "voice": [
+    {
+      "label": "Convidar à prática",
+      "note": "“O que você colocou para funcionar?” abre uma conversa concreta e dá ao membro espaço para mostrar seu trabalho."
+    },
+    {
+      "label": "Experimentar junto",
+      "note": "“Bora testar?” cabe em uma conversa. Para uma oficina, diga o que testar e que resultado observar."
+    },
+    {
+      "label": "Reconhecer a descoberta",
+      "note": "“Funcionou!” celebra a tentativa. Uma boa pergunta seguinte é “O que você mudou para chegar lá?”."
+    }
+  ],
+  "logo": {
+    "image": "marca/simbolo-vibesociety.svg",
+    "label": "Símbolo da VibeSociety",
+    "note": "Nas peças de canal, o símbolo e o nome identificam a comunidade. Órbita ocupa o espaço da ilustração."
+  },
+  "applications": [
+    {
+      "image": "perfil/orbita-1080.png",
+      "label": "Perfil",
+      "note": "Mestre quadrado para recorte circular."
+    },
+    {
+      "image": "aplicacoes/landing.png",
+      "label": "Landing",
+      "note": "Composição proposta com convite e cena, em desktop."
+    },
+    {
+      "image": "aplicacoes/landing-mobile.png",
+      "label": "Landing no celular",
+      "note": "A ação aparece antes da imagem."
+    },
+    {
+      "image": "instagram/post.png",
+      "label": "Feed",
+      "note": "Pergunta e pose Examinar."
+    },
+    {
+      "image": "instagram/story.png",
+      "label": "Story",
+      "note": "Pergunta de resposta e pose Celebrar."
+    },
+    {
+      "image": "aplicacoes/whatsapp.png",
+      "label": "WhatsApp",
+      "note": "Estudo de conversa com reação e pergunta de continuidade."
+    },
+    {
+      "image": "primeiro-teste/fotogramas/revelar.webp",
+      "label": "O primeiro teste",
+      "note": "Piloto local da campanha. A mesma correção orienta a landing, o carrossel e a bancada de repetição."
+    }
+  ],
+  "editorial": {
+    "moodboard": "editorial/prancha.html",
+    "brandBook": "editorial/livro.html",
+    "stylesheet": "editorial/edicao.css"
+  }
+}

@@ -42,3 +42,7 @@ Look at the render before you deliver it. If it lost the face, the subject or th
 ## 5. Deliver
 
 Reply with the spec on one line, the folder path, the render (or why there is none), and one sentence on what to try next (another state, a variation, a sticker set).
+
+## Continue from the selected mascot
+
+When a request already identifies an approved character, reuse its spec, palette and render. For a moodboard, continue with [direct-mascot-brand](../direct-mascot-brand/SKILL.md). For a branding kit or brand book, run [build-mascot-brand-kit](../build-mascot-brand-kit/SKILL.md). For just channel assets or poses, use [produce-mascot-assets](../produce-mascot-assets/SKILL.md). If these deliverables were part of the original request, run the corresponding stage before delivering.

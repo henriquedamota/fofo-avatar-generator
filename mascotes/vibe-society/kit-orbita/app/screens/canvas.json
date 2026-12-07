@@ -1,0 +1,128 @@
+{
+  "viewport": [
+    390,
+    844
+  ],
+  "boards": [
+    {
+      "file": "boas-vindas.html",
+      "title": "Boas-vindas",
+      "section": "Produto"
+    },
+    {
+      "file": "interesse.html",
+      "title": "Seu objetivo",
+      "section": "Produto"
+    },
+    {
+      "file": "ritmo.html",
+      "title": "Seu ritmo",
+      "section": "Produto"
+    },
+    {
+      "file": "inicio.html",
+      "title": "Sua bancada",
+      "section": "Produto"
+    },
+    {
+      "file": "mural.html",
+      "title": "Mural de projetos",
+      "section": "Produto"
+    },
+    {
+      "file": "projeto.html",
+      "title": "Formulário → planilha",
+      "section": "Produto"
+    },
+    {
+      "file": "mentoria.html",
+      "title": "Pedir ajuda",
+      "section": "Produto"
+    },
+    {
+      "file": "notas.html",
+      "title": "Caderno de testes",
+      "section": "Produto"
+    },
+    {
+      "file": "aula.html",
+      "title": "A primeira automação",
+      "section": "Produto"
+    },
+    {
+      "file": "oficina.html",
+      "title": "Oficina de protótipos",
+      "section": "Produto"
+    },
+    {
+      "file": "conclusao.html",
+      "title": "Teste concluído",
+      "section": "Produto"
+    },
+    {
+      "file": "marco.html",
+      "title": "Primeiro projeto",
+      "section": "Produto"
+    },
+    {
+      "file": "avisos.html",
+      "title": "Lembretes",
+      "section": "Produto"
+    },
+    {
+      "file": "retorno.html",
+      "title": "Retomar um teste",
+      "section": "Produto"
+    },
+    {
+      "file": "perfil.html",
+      "title": "Seu perfil",
+      "section": "Produto"
+    },
+    {
+      "file": "fundamentos.html",
+      "title": "Identidade do produto",
+      "section": "Fundamentos"
+    },
+    {
+      "file": "cores.html",
+      "title": "Papéis da cor",
+      "section": "Fundamentos"
+    },
+    {
+      "file": "tipografia.html",
+      "title": "Satoshi",
+      "section": "Fundamentos"
+    },
+    {
+      "file": "forma-movimento.html",
+      "title": "Forma e movimento",
+      "section": "Fundamentos"
+    },
+    {
+      "file": "mascote.html",
+      "title": "Estados de Órbita",
+      "section": "Fundamentos"
+    },
+    {
+      "file": "botoes.html",
+      "title": "Botões e controles",
+      "section": "Fundamentos"
+    },
+    {
+      "file": "cartoes.html",
+      "title": "Cartões de conteúdo",
+      "section": "Fundamentos"
+    },
+    {
+      "file": "navegacao.html",
+      "title": "Navegação",
+      "section": "Fundamentos"
+    },
+    {
+      "file": "fluxo.html",
+      "title": "Mapa da experiência",
+      "section": "Fundamentos"
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Guia de marca · VibeSociety</title><style>* {
+  box-sizing: border-box;
+}
+html {
+  background: #e7e9ec;
+  color: #152132;
+  font:
+    16px/1.45 system-ui,
+    sans-serif;
+}
+body {
+  margin: 0;
+}
+main {
+  max-width: 1180px;
+  margin: auto;
+}
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+.sheet {
+  padding: clamp(24px, 4vw, 56px);
+  background: #fbfbf8;
+  margin: 18px 0;
+}
+.sheet header {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: baseline;
+  padding-bottom: 10px;
+  border-bottom: 1px solid currentColor;
+  margin-bottom: 26px;
+}
+.sheet header b {
+  font-size: 20px;
+  letter-spacing: -0.05em;
+}
+.sheet header span,
+code {
+  font:
+    13px/1.5 ui-monospace,
+    monospace;
+}
+h1 {
+  font-size: clamp(54px, 8vw, 104px);
+  line-height: 0.97;
+  letter-spacing: -0.075em;
+}
+h2 {
+  font-size: clamp(36px, 5vw, 62px);
+  line-height: 1.03;
+  letter-spacing: -0.06em;
+  margin: 22px 0 32px;
+}
+h3 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+h3:not(:first-child) {
+  margin-top: 24px;
+}
+.lead {
+  max-width: 72ch;
+  font-size: 19px;
+  margin: 12px 0 22px;
+}
+.board-images,
+.cover-grid,
+.identity {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  gap: 20px;
+}
+.board-images figure {
+  position: relative;
+  overflow: hidden;
+  background: #121b2a;
+}
+.board-images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.board-images .master img {
+  object-fit: contain;
+}
+.board-images figcaption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 28px 16px 14px;
+  background: linear-gradient(transparent, #101929ed);
+  color: white;
+}
+.board-images .master {
+  min-height: 320px;
+}
+.board-images {
+  min-height: 380px;
+}
+.refs {
+  display: grid;
+  grid-auto-rows: minmax(150px, 1fr);
+  gap: 10px;
+}
+.refs img {
+  position: absolute;
+  inset: 0;
+}
+.notes,
+.palette,
+.states,
+.applications {
+  display: grid;
+  gap: 15px;
+}
+.notes {
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  margin: 26px 0;
+}
+.note b,
+figcaption b {
+  display: block;
+  font-size: 18px;
+}
+.note p,
+figcaption span {
+  display: block;
+  font-size: 15px;
+  line-height: 1.45;
+  margin: 4px 0;
+}
+.palette {
+  grid-template-columns: repeat(auto-fit, minmax(105px, 1fr));
+  gap: 6px;
+}
+.palette i {
+  display: block;
+  height: 44px;
+  border: 1px solid #0001;
+}
+.palette b,
+.palette code {
+  display: block;
+  font-size: 13px;
+  margin-top: 3px;
+}
+.cover {
+  color: #fff;
+  background: #142033;
+}
+.cover-grid {
+  align-items: center;
+}
+.cover img {
+  width: 100%;
+}
+.signature {
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  font-size: clamp(32px, 4.2vw, 62px);
+  line-height: 1.04;
+  margin: 24px 0;
+}
+.identity {
+  gap: 38px;
+}
+.identity figure {
+  margin-top: 12px;
+}
+.identity figure img {
+  height: 195px;
+  width: 100%;
+  object-fit: cover;
+}
+.identity > div:first-child figure img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+.avatars {
+  display: flex;
+  align-items: end;
+  gap: 16px;
+  margin-top: 18px;
+}
+.avatars div {
+  font-size: 12px;
+}
+.avatars img {
+  border-radius: 50%;
+  margin-bottom: 6px;
+}
+.specimen {
+  border-top: 1px solid #aeb8c1;
+  margin-top: 25px;
+}
+.states {
+  grid-template-columns: repeat(5, 1fr);
+}
+.states img {
+  width: 100%;
+}
+.applications {
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+}
+.applications img {
+  background: #e3e8ef;
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+}
+figcaption {
+  margin-top: 5px;
+}
+.board-images figcaption {
+  margin: 0;
+}
+@media (max-width: 650px) {
+  .sheet {
+    margin: 0 0 10px;
+  }
+  .cover-grid,
+  .board-images,
+  .identity {
+    grid-template-columns: 1fr;
+  }
+  .board-images .master {
+    min-height: 0;
+  }
+  .master img {
+    max-height: 330px;
+  }
+  .refs {
+    grid-auto-rows: 210px;
+  }
+  .states {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .lead {
+    font-size: 17px;
+  }
+}
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+@media print {
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  html,
+  body {
+    background: white;
+  }
+  main {
+    max-width: none;
+  }
+  .sheet {
+    margin: 0;
+    padding: 10mm 13mm;
+    min-height: 209mm;
+    break-before: page;
+  }
+  .sheet:first-child {
+    break-before: auto;
+  }
+  .sheet header {
+    margin-bottom: 18px;
+  }
+  .sheet h2 {
+    font-size: 50px;
+  }
+  .cover-grid {
+    min-height: 160mm;
+  }
+  .board h1 {
+    font-size: 60px;
+  }
+  .board .lead {
+    font-size: 16px;
+  }
+  .board-images {
+    height: 93mm;
+    min-height: 0;
+  }
+  .board-images .master {
+    min-height: 0;
+  }
+  .refs {
+    grid-auto-rows: minmax(0, 1fr);
+  }
+  .board .notes {
+    margin: 15px 0;
+  }
+  .palette i {
+    height: 32px;
+  }
+  .states figure,
+  .applications figure,
+  .note {
+    break-inside: avoid;
+  }
+  .applications img {
+    height: 190px;
+  }
+}
+@media print {
+  .board {
+    padding: 8mm 12mm;
+  }
+  .board header {
+    margin-bottom: 12px;
+  }
+  .board h1 {
+    font-size: 54px;
+  }
+  .board .lead {
+    line-height: 1.3;
+    margin: 8px 0 12px;
+  }
+  .board-images {
+    height: 76mm;
+  }
+  .board .note p {
+    font-size: 14px;
+  }
+  .board .notes {
+    margin: 12px 0;
+  }
+  .board .palette i {
+    height: 25px;
+  }
+}
+
+@font-face{font-family:Satoshi;src:local("Satoshi Variable"),local("Satoshi"),url("marca/fontes/Satoshi-Variable.woff2") format("woff2");font-weight:300 900;font-display:swap}
+html,body{background:#dbe1e8;color:#101c31}main{max-width:1200px}.plate{--paper:#f5f7fb;--ink:#101c31;--dim:#43536b;--line:#b7c4d3;--fill:#e4ebf3;font:500 18px/1.4 Satoshi,Arial,sans-serif;background:var(--paper);color:var(--ink);display:flex;flex-flow:column;position:relative;min-height:780px;padding:31px 46px 27px;margin:18px 0;isolation:isolate}.night{--paper:#101c31;--ink:#f7faff;--dim:#c0cee1;--line:#415168;--fill:#1b2a42}.orangeplate{--paper:#ff8438;--ink:#101c31;--dim:#32323d;--line:#9c501f;--fill:#ffab75}.plate *{min-width:0}.plate h1,.plate h2,.plate h3,.plate p,.plate figure,.plate figcaption{margin:0}.plate h1,.plate h2,.plate h3{font-weight:820;line-height:1.005;letter-spacing:-.057em}.plate h1{font-size:clamp(74px,9vw,125px)}.plate h2{font-size:clamp(42px,5vw,72px)}.plate h3{font-size:29px}.plate p{line-height:1.38}.plate .micro,.plate small{font-size:14px;line-height:1.3;color:var(--dim)}.plate .folio,.plate .foot{display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:14px;line-height:1.1;position:relative;z-index:2}.plate .folio{padding-bottom:13px;border-bottom:1px solid var(--line)}.plate .sign{display:inline-flex;align-items:center;gap:7px;font-size:20px;font-weight:810;letter-spacing:-.052em}.plate .sign img{width:22px;height:22px}.plate .foot{border-top:1px solid var(--line);padding-top:13px;margin-top:auto;color:var(--dim)}.plate .intro{margin:23px 0 21px}.plate .intro>p{margin-top:9px;color:var(--dim);font-size:19px;max-width:84ch}.plate .work{flex:1;padding-bottom:17px}.plate .pair,.plate .split{display:grid;grid-template-columns:1fr 1fr;gap:26px}.plate .split{grid-template-columns:1.15fr .85fr}.plate .pair>*,.plate .split>*{min-width:0}.plate .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.plate .label{font-weight:780}.plate .copy p+p{margin-top:12px}.plate .copy h3{margin-bottom:9px}.plate .rule-row{display:grid;grid-template-columns:1fr 2.1fr;gap:15px;padding:16px 0;border-top:1px solid var(--line)}.plate .rule-row strong{font-weight:790}.plate figcaption{font-size:16px;line-height:1.28;padding-top:8px;color:var(--dim)}.plate .caption{font-size:16px;color:var(--dim);margin-top:10px}.plate .pic{width:100%;display:block;object-fit:cover}.plate .inset{background:var(--fill);padding:23px}.plate .spread-img{width:100%;height:408px;object-fit:contain;background:var(--fill)}.plate .say{font-weight:800;letter-spacing:-.055em;line-height:1.01;font-size:clamp(36px,4.2vw,61px)}.plate .warm{color:#ff8438}.plate a{color:inherit;text-underline-offset:3px}.cover-ed{background:#101c31;color:#f7faff}.cover-ed .work{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:16px}.cover-ed .opening{position:relative;z-index:1}.cover-ed .opening p{font-size:26px;letter-spacing:-.025em;max-width:22ch;color:#d7e2f2;margin-top:20px}.cover-ed .opening .kind{font-size:16px;color:#ffb27e;margin-bottom:15px}.cover-ed .scene{width:100%;max-height:598px;object-fit:contain;background:#101c31}.cover-ed .foot{border-color:#394a62}
+.plate .hero-crop{height:435px;width:100%;object-fit:cover;object-position:center 43%}.plate .diagram{position:relative;background:#101c31}.plate .diagram img{width:100%;height:405px;object-fit:contain}.plate .detail-strip img{width:100%;height:132px;object-fit:cover}.plate .detail-strip{margin-bottom:16px}.plate .logofield{height:160px;background:var(--fill);display:grid;place-items:center}.plate .logofield .sign{font-size:32px}.plate .logofield .sign img{width:38px;height:38px}.plate .scales{display:flex;gap:25px;align-items:end;padding:18px 0}.plate .scales figure{text-align:center}.plate .scales img,.plate .crop-pair img{border-radius:100%}.plate .crop-pair{display:flex;gap:30px}.plate .crop-pair .mask{width:98px;height:98px;overflow:hidden;border-radius:100%;background:#101c31}.plate .crop-pair .mask img{width:100%;height:100%}.plate .crop-pair .bad img{transform:scale(1.83)}
+.plate .swatches{display:grid;grid-template-columns:1.35fr 1.15fr 1fr .85fr 1fr;gap:3px}.plate .swatches>div{padding:14px;height:160px;display:flex;flex-direction:column;justify-content:flex-end}.plate .swatches span{display:block;font:14px ui-monospace,monospace}.plate .swatches b{font-size:21px}.plate .chiptest{padding:18px 16px;margin-bottom:8px;font-size:20px;font-weight:780}.plate .samples{margin-top:24px}.plate .typeart{display:block;width:100%;height:auto}.plate .typebig{font-size:clamp(65px,9vw,133px);letter-spacing:-.075em;line-height:1;font-weight:820;margin-bottom:18px}.plate .pairposes{display:grid;grid-template-columns:1fr 1fr;gap:24px}.plate .pose{display:grid;grid-template-columns:minmax(0,1fr);align-content:start}.plate .pose img{width:100%;height:352px;object-fit:contain;background:var(--fill)}.plate .pose figcaption b{color:var(--ink);display:inline;font-size:21px}.plate .pose figcaption p{margin-top:5px;font-size:16px}.plate .motion-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.plate .motion-grid img{width:100%;background:#24354e}.plate .motion-grid figcaption b{color:var(--ink);font-size:18px}.plate .motion-grid figcaption span{display:block;font-size:14px}.plate .pull{border-left:4px solid #ff8438;padding-left:16px;margin-top:23px;max-width:75ch}
+.plate .webdesk{width:100%;height:355px;object-fit:contain;background:#e6ebf2}.plate .phoneimg{height:395px;width:auto;max-width:100%;object-fit:contain}.plate .webproof{display:grid;grid-template-columns:3.1fr 1fr;gap:20px;align-items:center}.plate .network{display:grid;grid-template-columns:1fr .7fr 1.1fr;gap:22px;align-items:start}.plate .network>figure>img{height:405px;max-width:100%;width:auto;object-fit:contain}.plate .chatspread{display:grid;grid-template-columns:.83fr 1.17fr;gap:28px;align-items:start}.plate .chatspread .chatproof{max-height:424px;width:100%;object-fit:contain;background:#dbe4eb}.plate .stickrow{display:flex;gap:14px;align-items:center;margin:10px 0}.plate .stickrow img{width:70px;height:70px;object-fit:contain}.plate .library{display:grid;grid-template-columns:1fr 1fr;gap:15px 28px}.plate .library article{border-top:1px solid var(--line);padding:12px 0}.plate .library h3{font-size:22px;margin-bottom:5px}.plate .library p{font-size:16px}.plate .library code,.plate .hintcode{font:14px/1.35 ui-monospace,monospace;overflow-wrap:anywhere}
+.plate .boardwork{display:grid;grid-template-columns:1.05fr .85fr 1fr;grid-template-rows:260px 152px;gap:8px}.plate .boardwork figure{position:relative;overflow:hidden}.plate .boardwork img{width:100%;height:100%;object-fit:cover}.plate .boardwork figcaption{position:absolute;left:0;bottom:0;width:100%;padding:25px 12px 10px;color:white;background:linear-gradient(transparent,#101c31df);font-size:14px}.plate .boardwork .anchor{grid-row:span 2}.plate .boardwork .anchor img{object-position:45% center}.plate .boardwork .boardquote{display:flex;flex-direction:column;justify-content:space-between;padding:18px;background:#ff8438;color:#101c31}.plate .boardquote strong{font-size:29px;line-height:1.01;letter-spacing:-.045em}.plate .boardquote span{font-size:14px}.plate .boardpal{display:flex;align-items:center;gap:5px;margin-top:12px}.plate .boardpal i{width:34px;height:14px;border:1px solid #ffffff44}.plate .boardpal span{font-size:14px;margin-left:9px}
+@media screen and (max-width:760px){.plate{margin:0 0 9px;padding:24px 19px;min-height:0}.plate .intro{margin:21px 0 18px}.plate .intro>p{font-size:17px}.plate .work{padding-bottom:22px}.plate .folio,.plate .foot{font-size:12px}.plate .sign{font-size:17px}.plate .pair,.plate .split,.plate .trio,.plate .pairposes,.plate .network,.plate .webproof,.plate .chatspread,.plate .library,.cover-ed .work{grid-template-columns:minmax(0,1fr)}.cover-ed .opening{padding:24px 0 0}.cover-ed .scene{max-height:420px}.plate .motion-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.plate .swatches{grid-template-columns:repeat(2,1fr)}.plate .swatches>div{height:102px}.plate .boardwork{grid-template-columns:1fr 1fr;grid-template-rows:210px 150px 145px}.plate .boardwork .anchor{grid-column:span 2;grid-row:auto}.plate .boardwork .anchor img{object-position:center 56%}.plate .boardquote strong{font-size:22px}.plate .boardquote{padding:10px!important}.plate .boardpal{flex-wrap:wrap}.plate .webdesk,.plate .spread-img,.plate .diagram img,.plate .hero-crop{height:auto}.plate .pose img{height:auto;max-height:430px}.plate .webproof .phoneimg{margin:auto}.plate .rule-row{grid-template-columns:.75fr 1.5fr}.plate .network figure{justify-self:center}.plate .foot{line-height:1.3}.plate .scales{gap:15px}}
+@page{size:1200px 780px;margin:0}@media print{html,body,main{width:1200px;max-width:none;background:#fff}.plate{margin:0;width:1200px;height:780px;min-height:780px;break-after:page;break-inside:avoid}.plate:last-child{break-after:auto}.plate h2{font-size:61px}.plate h1{font-size:119px}.plate .say{font-size:53px}.plate .work{min-height:0}.plate a{text-decoration:none}}
+.plate .boardwork .anchor{background:#0c172c}.plate .boardwork .anchor img,.plate .boardwork img[src$="celebrar.webp"]{object-fit:contain}.plate .boardwork figure:has(img[src$="celebrar.webp"]){background:#101b36}
+@media print{.plate:has(.diagram) .rule-row{padding:10px 0}.plate:has(.diagram) .detail-strip img{height:110px}}
+.plate .printed-file{display:none}
+@media print{.plate .library a{display:none}.plate .library .printed-file{display:inline}}
+
+.plate .ed-four,.plate .ed-logos,.plate .ed-product,.plate .ed-channels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.plate .ed-four img{height:295px;width:100%;object-fit:contain;background:var(--fill)}.plate .ed-four figcaption span,.plate .ed-product figcaption span,.plate .ed-channels figcaption span,.plate .ed-logos figcaption span{display:block;margin-top:6px}.plate .ed-four figcaption b,.plate .ed-logos figcaption b,.plate .ed-product figcaption b{font-size:22px;color:var(--ink)}.plate .ed-logos{grid-template-columns:repeat(2,1fr);gap:15px 22px}.plate .ed-logos img{width:100%;height:132px;object-fit:contain;padding:15px;background:#e5ecf6}.plate .ed-logos figure:nth-child(even) img{background:#101c31}.plate .ed-channels{grid-template-columns:repeat(3,1fr)}.plate .ed-channels img{width:100%;height:340px;object-fit:contain}.plate .ed-product img{width:100%;height:340px;object-fit:contain;background:#dae4ee}@media screen and (max-width:760px){.plate .ed-four,.plate .ed-logos,.plate .ed-product,.plate .ed-channels{grid-template-columns:repeat(2,minmax(0,1fr))}.plate .ed-four img,.plate .ed-product img,.plate .ed-channels img{height:auto}.plate .ed-logos img{height:96px}}
+
+.campaign-ed .trio img{width:100%;aspect-ratio:1.5;object-fit:cover}.campaign-ed .trio figcaption{font-size:1em;margin-top:.4em}.campaign-ed small{display:block;margin-top:1em}
+@media print{.campaign-ed .campaign-links{display:none}.campaign-ed .printed-file{display:block}}
+</style></head><body><main><section class="plate cover-ed night">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span><span>Guia de marca do mascote · Edição 04</span></div>
+
+<div class="work"><div class="opening"><p class="kind">Guia de identidade e uso</p><h1>Órbita</h1><p>Uma sonda acompanha quem está colocando uma ideia para funcionar.</p></div><img src="poses/examinar.webp" alt="Órbita examina um pequeno protótipo sobre a bancada." class="scene" ></div>
+<div class="foot"><span>Vibe Society · Comunidade para criar com IA</span><span>Órbita &nbsp;/&nbsp; 01</span></div>
+</section>
+<section class="plate ">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span><span>Papel do personagem</span></div>
+<div class="intro"><h2>O primeiro teste</h2><p>Alguém mostra um formulário que, pela primeira vez, enviou uma resposta à planilha. É nesse momento que Órbita entra na conversa.</p></div>
+<div class="work"><div class="split"><figure><img src="poses/receber.webp" alt="Órbita se inclina e mantém os olhos voltados para quem chega." class="hero-crop" ><figcaption>Receber · O pequeno desvio do olhar abre a conversa.</figcaption></figure><div class="copy"><h3>Quem conduz é a pessoa que fez.</h3><p>Na Vibe Society, pessoas de áreas e experiências diferentes constroem com IA. A sonda aproxima o olhar do que elas têm para mostrar.</p><div class="rule-row"><strong>Ao chegar</strong><p>Órbita abre espaço. “Qual parte do projeto você quer experimentar?”</p></div><div class="rule-row"><strong>Ao testar</strong><p>Olha para o artefato e ajuda a localizar uma mudança observável.</p></div><div class="rule-row"><strong>Ao conseguir</strong><p>Celebra a tentativa. A próxima pergunta volta para quem construiu.</p></div></div></div></div>
+<div class="foot"><span>Esfera e paleta escolhidas por Henrique · Cenas e exemplos de uso propostos nesta edição</span><span>Órbita &nbsp;/&nbsp; 02</span></div>
+</section>
+<section class="plate night">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span><span>Construção</span></div>
+<div class="intro"><h2>Como reconhecer Órbita</h2><p>No retrato de referência, o anel passa à frente do corpo e sobe para a direita. O rosto permanece legível no espaço entre a esfera e o aro.</p></div>
+<div class="work"><div class="split"><div class="diagram"><img src="identidade/orbita/render.png" alt="Retrato aprovado com a faixa do visor, os dois olhos e o ponto no anel." class="" ></div><div><div class="detail-strip"><img src="marca/detalhe-anel.jpg" alt="Encontro do visor, aro mandarina e indicador creme." class="" ></div><div class="rule-row"><strong>Casco</strong><p>Azul-cobalto escovado, volume esférico e juntas discretas. Uma luz ampla descreve a curvatura.</p></div><div class="rule-row"><strong>Visor</strong><p>Faixa azul-marinho contínua com dois olhos creme de cantos suaves. O olhar muda de direção dentro da faixa.</p></div><div class="rule-row"><strong>Anel</strong><p>Uma órbita rígida e um único indicador luminoso. Nas poses inclinadas, o conjunto gira com o corpo.</p></div></div></div></div>
+<div class="foot"><span>Mestre aprovado · identidade/orbita/render.png</span><span>Órbita &nbsp;/&nbsp; 03</span></div>
+</section>
+<section class="plate ">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span><span>Assinatura e escala</span></div>
+<div class="intro"><h2>Símbolo, rosto e recorte</h2><p>O símbolo assina a marca. O avatar sinaliza uma presença da comunidade na lista de conversas. Em uma peça com os dois, cada um ocupa seu próprio espaço.</p></div>
+<div class="work"><div class="pair"><div><div class="logofield"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span></div><p class="caption">Assinatura editorial com o símbolo vigente do portal e o nome em Satoshi. Na composição, reserve ao redor uma margem equivalente a um módulo interno do símbolo.</p><div class="scales"><figure><img src="perfil/orbita-1080.png" alt="Avatar circular de Órbita em 28 pixels" class="" width="28" height="28"><figcaption>28 px</figcaption></figure><figure><img src="perfil/orbita-1080.png" alt="Avatar circular de Órbita em 48 pixels" class="" width="48" height="48"><figcaption>48 px</figcaption></figure><figure><img src="perfil/orbita-1080.png" alt="Avatar circular de Órbita em 96 pixels" class="" width="96" height="96"><figcaption>96 px</figcaption></figure></div><p class="micro">Tamanhos nativos no HTML em zoom de 100%. Em 28 px, priorize a silhueta e a diagonal.</p></div><div class="inset"><h3>Teste a máscara circular</h3><div class="crop-pair" style="margin:22px 0"><figure><div class="mask"><img src="perfil/orbita-1080.png" alt="Anel inteiro dentro do recorte" class="" ></div><figcaption>Com respiro</figcaption></figure><figure><div class="mask bad"><img src="perfil/orbita-1080.png" alt="Aproximação que corta o anel" class="" ></div><figcaption>Recorte excessivo</figcaption></figure></div><p>Use o mestre quadrado de 1080 px. Confira as duas pontas do anel dentro do círculo antes de exportar. Para uma macro editorial, o corte pode aproximar o ponto de luz desde que o retrato completo apareça em outro lugar.</p></div></div></div>
+<div class="foot"><span>Símbolo publicado no portal · Regra de respiro proposta para as peças do Órbita</span><span>Órbita &nbsp;/&nbsp; 04</span></div>
+</section>
+<section class="plate ">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span><span>Paleta</span></div>
+<div class="intro"><h2>Cor, matéria e luz</h2><p>O azul liga o personagem à interface. O anel mandarina conduz o olhar até o ponto de luz e acrescenta calor ao metal.</p></div>
+<div class="work"><div class="swatches"><div style="background:#0869F5;color:#fff"><b>Cobalto</b><span>#0869F5</span></div><div style="background:#FF8438;color:#101c31"><b>Mandarina</b><span>#FF8438</span></div><div style="background:#14243B;color:#fff"><b>Visor</b><span>#14243B</span></div><div style="background:#FFF1C6;color:#101c31"><b>Luz</b><span>#FFF1C6</span></div><div style="background:#101C31;color:#fff"><b>Fundo</b><span>#101C31</span></div></div><div class="trio samples"><div><div class="chiptest" style="background:#0869F5;color:#F7FAFF">Entrar na comunidade</div><p class="micro">Ação do portal · Texto gelo em azul · 4,62:1</p></div><div><div class="chiptest" style="background:#FF8438;color:#101C31">Qual foi o ajuste?</div><p class="micro">Destaque editorial · Texto escuro em mandarina · 6,99:1</p></div><div><div class="chiptest" style="background:#14243B;color:#FFF1C6">Dois olhos e um sinal</div><p class="micro">Detalhe do personagem · Creme em visor · 13,86:1</p></div></div><p class="pull">Na landing, o botão continua azul. Reserve o laranja para o anel e os destaques editoriais. Laranja sobre o canvas claro do site tem contraste de 2,27:1 e perde legibilidade em texto pequeno.</p></div>
+<div class="foot"><span>Contrastes calculados em sRGB entre os pares exibidos · Valores do personagem em mascot-colors.json</span><span>Órbita &nbsp;/&nbsp; 05</span></div>
+</section>
+<section class="plate night">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span><span>Tipografia</span></div>
+<div class="intro"><h2>Satoshi em uso</h2><p>A mesma família conduz a pergunta, o convite e a legenda. O que muda é o peso, a escala e o espaço em torno de cada frase.</p></div>
+<div class="work"><div class="split"><div class="inset" style="background:#f5f7fb"><img src="marca/amostra-satoshi.svg" alt="Amostra em Satoshi: Um primeiro teste já conta. Que parte do projeto você conseguiu testar?" class="typeart" ></div><div><div class="rule-row"><strong>Chamada</strong><p>Use peso 800–850, entrelinha próxima de 1 e uma pergunta curta. Quebre a linha preservando o sentido de cada trecho.</p></div><div class="rule-row"><strong>Convite</strong><p>Use peso 450–550 e entrelinha de 1,35 a 1,5. Diga o que compartilhar ou o que testar.</p></div><div class="rule-row"><strong>Legenda</strong><p>Em 14–16 px, dê contexto à imagem ou identifique a peça. Garanta contraste no fundo escolhido.</p></div></div></div><p class="pull">A frase grande pode viver sozinha na capa de um post. No corpo do guia, mantenha a leitura confortável para quem está chegando ao assunto.</p></div>
+<div class="foot"><span>Satoshi · Deni Anggara / Indian Type Foundry · Amostra vetorial preservada no kit</span><span>Órbita &nbsp;/&nbsp; 06</span></div>
+</section>
+<section class="plate night">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span><span>Poses · Primeiro encontro</span></div>
+<div class="intro"><h2>Chegar e observar</h2><p>Um fundo claro deixa a aproximação leve. Na bancada escura, a luz sobre a pequena peça revela para onde o personagem está olhando.</p></div>
+<div class="work"><div class="pairposes"><figure class="pose"><img src="poses/receber.webp" alt="Corpo em suspensão e olhar voltado para um lado." class="" ><figcaption><b>Receber</b><p>Corpo em suspensão e olhar voltado para um lado. Use em acolhimento e abertura de conversa.</p></figcaption></figure><figure class="pose"><img src="poses/examinar.webp" alt="Órbita baixa o visor até o protótipo translúcido." class="" ><figcaption><b>Examinar</b><p>Órbita baixa o visor até o protótipo translúcido. Use quando alguém apresenta o primeiro resultado.</p></figcaption></figure></div></div>
+<div class="foot"><span>Cenas derivadas do render aprovado · Mestres em PNG e cópias para web</span><span>Órbita &nbsp;/&nbsp; 07</span></div>
+</section>
+<section class="plate ">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span><span>Poses · Depois do primeiro teste</span></div>
+<div class="intro"><h2>Ajustar e celebrar</h2><p>O movimento pode mudar bastante sem acrescentar membros ao personagem. O indicador do anel e a distância até a bancada carregam a ação.</p></div>
+<div class="work"><div class="pairposes"><figure class="pose"><img src="poses/ajustar.webp" alt="O casco inclina para a direita e o indicador encontra uma marca no medidor." class="" ><figcaption><b>Ajustar</b><p>O casco inclina para a direita e o indicador encontra uma marca no medidor. Use ao comparar duas tentativas ou rever um detalhe.</p></figcaption></figure><figure class="pose"><img src="poses/celebrar.webp" alt="A esfera sobe, o olhar se ergue e a sombra se afasta da base." class="" ><figcaption><b>Celebrar</b><p>A esfera sobe, o olhar se ergue e a sombra se afasta da base. Use quando a pessoa relata um resultado concreto.</p></figcaption></figure></div></div>
+<div class="foot"><span>A inclinação inversa em Ajustar acompanha a rotação do corpo · poses/direcao.json</span><span>Órbita &nbsp;/&nbsp; 08</span></div>
+</section>
+<section class="plate night"><div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="">VibeSociety</span><span>Poses · Investigar</span></div><div class="intro"><h2>Da escuta à comparação</h2><p>Quatro gestos para descobrir como um problema se comporta antes de tentar resolvê-lo.</p></div><div class="work"><div class="ed-four"><figure><img src="poses/escutar.webp" alt="Escutar"><figcaption><b>Escutar</b><span>Abra espaço para o relato antes de sugerir uma solução.</span></figcaption></figure><figure><img src="poses/conectar.webp" alt="Conectar"><figcaption><b>Conectar</b><span>Aproxime duas partes quando alguém liga uma ferramenta a outra.</span></figcaption></figure><figure><img src="poses/mapear.webp" alt="Mapear"><figcaption><b>Mapear</b><span>Mostre o caminho entre a entrada e o resultado.</span></figcaption></figure><figure><img src="poses/comparar.webp" alt="Comparar"><figcaption><b>Comparar</b><span>Observe duas saídas do mesmo teste.</span></figcaption></figure></div></div><div class="foot"><span>VibeSociety · Sistema de identidade</span><span>Órbita &nbsp;/&nbsp; 09</span></div></section>
+<section class="plate "><div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="">VibeSociety</span><span>Poses · Continuar</span></div><div class="intro"><h2>Compartilhar e voltar</h2><p>Quando o teste termina, Órbita apresenta o resultado, dá espaço para uma pausa e indica por onde retomar.</p></div><div class="work"><div class="ed-four"><figure><img src="poses/compartilhar.webp" alt="Compartilhar"><figcaption><b>Compartilhar</b><span>Apresente o que já está pronto para outra pessoa experimentar.</span></figcaption></figure><figure><img src="poses/pausar.webp" alt="Pausar"><figcaption><b>Pausar</b><span>Marque uma pausa que permita voltar ao teste depois.</span></figcaption></figure><figure><img src="poses/retomar.webp" alt="Retomar"><figcaption><b>Retomar</b><span>Convide a pessoa a continuar a partir do último ajuste.</span></figcaption></figure><figure><img src="poses/orientar.webp" alt="Orientar"><figcaption><b>Orientar</b><span>Indique uma ação específica para o próximo passo.</span></figcaption></figure></div></div><div class="foot"><span>VibeSociety · Sistema de identidade</span><span>Órbita &nbsp;/&nbsp; 10</span></div></section>
+<section class="plate night">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span><span>Movimento e vetor</span></div>
+<div class="intro"><h2>O gesto em poucos pixels</h2><p>No vetor desta edição, o arco cruza a frente da esfera na diagonal. A relação entre visor, olhos e indicador se mantém mesmo quando a textura do metal desaparece.</p></div>
+<div class="work"><div class="motion-grid"><figure><img src="movimento/repouso.svg" alt="Órbita em repouso" class="" ><figcaption><b>Repouso</b><span>Espera entre ações.</span></figcaption></figure><figure><img src="movimento/saudacao.svg" alt="Órbita em saudação" class="" ><figcaption><b>Saudação</b><span>Uma pessoa entra.</span></figcaption></figure><figure><img src="movimento/atencao.svg" alt="Órbita em atenção" class="" ><figcaption><b>Atenção</b><span>O projeto chega à conversa.</span></figcaption></figure><figure><img src="movimento/ajuste.svg" alt="Órbita em ajuste" class="" ><figcaption><b>Ajuste</b><span>Hora de rever um detalhe.</span></figcaption></figure><figure><img src="movimento/celebracao.svg" alt="Órbita em celebração" class="" ><figcaption><b>Celebração</b><span>O teste funcionou.</span></figcaption></figure></div><div class="pair" style="margin-top:26px"><div><h3>Em movimento</h3><p>Na tela, cada estado oscila em torno da sua pose. Use um estado por ocasião. Em modo de movimento reduzido, o gesto fica parado.</p></div><div><h3>Em repouso</h3><p>O PDF mostra os quadros estáticos. Use o retrato 3D no avatar e os vetores em interface, onde precisam ser leves e legíveis.</p></div></div></div>
+<div class="foot"><span>SVGs editoriais com fundo transparente e movimento reduzido · movimento/</span><span>Órbita &nbsp;/&nbsp; 11</span></div>
+</section>
+<section class="plate orangeplate">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span><span>Voz e comunidade</span></div>
+<div class="intro"><h2>Uma boa segunda pergunta</h2><p>Quando alguém compartilha um experimento, Órbita ajuda a conversa a continuar. A voz é curiosa, direta e compreensível para quem está fazendo o primeiro teste.</p></div>
+<div class="work"><div class="split"><div class="inset" style="background:#101c31;color:#fff"><p class="say">“O que você mudou para fazer a resposta chegar?”</p><p style="margin-top:18px;color:#c8d6e7">Depois de um membro contar que conectou um formulário a uma planilha.</p></div><div><div class="rule-row"><strong>Para receber</strong><p>“Qual parte do projeto você quer testar primeiro?” Uma pergunta com espaço para uma resposta pequena.</p></div><div class="rule-row"><strong>No meio do teste</strong><p>“Em que etapa parou?” Nomear uma etapa ajuda o grupo a oferecer uma ideia específica.</p></div><div class="rule-row"><strong>Ao celebrar</strong><p>“Funcionou! Qual ajuste fez a diferença?” Reconheça a tentativa e devolva o foco a quem construiu.</p></div></div></div></div>
+<div class="foot"><span>Exemplos editoriais · Conversas ilustrativas</span><span>Órbita &nbsp;/&nbsp; 12</span></div>
+</section>
+<section class="plate ">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span><span>Aplicação · Landing page</span></div>
+<div class="intro"><h2>A primeira dobra</h2><p>A pergunta e a descrição vêm da identidade do portal. Nesta composição proposta, o visitante encontra um convite e vê Órbita examinando o que alguém acabou de construir.</p></div>
+<div class="work"><div class="webproof"><figure><img src="aplicacoes/landing.png" alt="Estudo para desktop com pergunta e botão à esquerda e cena à direita." class="webdesk" ><figcaption>Desktop · 1440 × 850 px</figcaption></figure><figure><img src="aplicacoes/landing-mobile.png" alt="Versão de celular em coluna com convite antes da cena." class="phoneimg" ><figcaption>Celular · 390 × 844 px</figcaption></figure></div><p class="caption">No celular, o botão aparece antes da imagem. O exemplo editável adapta a composição à largura disponível.</p></div>
+<div class="foot"><span>Estudo de aplicação · Fonte editável em aplicacoes/landing.html</span><span>Órbita &nbsp;/&nbsp; 13</span></div>
+</section>
+<section class="plate night">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span><span>Aplicação · Instagram</span></div>
+<div class="intro"><h2>Uma conversa em dois formatos</h2><p>No feed, o convite pede que a pessoa mostre o teste. No story, a pergunta seguinte abre espaço para contar o ajuste que fez diferença.</p></div>
+<div class="work"><div class="network"><figure><img src="instagram/post.png" alt="Post que convida a mostrar um primeiro teste." class="pic" ><figcaption>Feed · 1080 × 1350 px</figcaption></figure><figure><img src="instagram/story.png" alt="Story com a pergunta Qual ajuste fez funcionar?" class="pic" ><figcaption>Story · 1080 × 1920 px</figcaption></figure><div class="copy"><h3>Troque a pergunta, preserve a ação.</h3><p>O post usa a pose Examinar para acompanhar a apresentação do projeto. A legenda da peça orienta os comentários.</p><p>O story usa Celebrar. A chamada à resposta fica afastada das bordas para conviver com os controles do aplicativo.</p></div></div></div>
+<div class="foot"><span>Fontes editáveis e exportações em instagram/</span><span>Órbita &nbsp;/&nbsp; 14</span></div>
+</section>
+<section class="plate ">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span><span>Aplicação · WhatsApp</span></div>
+<div class="intro"><h2>O mascote no grupo</h2><p>O avatar identifica a comunidade. A figurinha reage a uma tentativa e a mensagem seguinte convida a compartilhar o que se aprendeu.</p></div>
+<div class="work"><div class="chatspread"><figure><img src="aplicacoes/whatsapp.png" alt="Estudo de conversa: uma pessoa liga o formulário à planilha e a comunidade pergunta o que mudou." class="chatproof" ><figcaption>Conversa ilustrativa · 390 × 720 px</figcaption></figure><div><h3>Uma reação, depois uma pergunta.</h3><div class="rule-row"><strong>Perfil</strong><p>Use o retrato quadrado. Verifique a máscara circular a 28 e 48 px antes de trocar o avatar.</p></div><div class="rule-row"><strong>Reação</strong><p>“Funcionou!” faz sentido depois de um resultado. “Bora testar?” acompanha um convite para experimentar.</p></div><div class="rule-row"><strong>Continuidade</strong><p>Depois da figurinha, faça uma pergunta sobre o processo. Outra pessoa pode aproveitar a descoberta.</p></div><div class="stickrow"><img src="figurinhas/bora-testar.webp" alt="Bora testar?" class="" ><img src="figurinhas/pensando.webp" alt="Pensando" class="" ><img src="figurinhas/funcionou.webp" alt="Funcionou!" class="" ></div></div></div></div>
+<div class="foot"><span>Mestre de perfil em perfil/ · Figurinhas de conversa em figurinhas/</span><span>Órbita &nbsp;/&nbsp; 15</span></div>
+</section>
+<section class="plate ">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span><span>Estudos para eventos e cursos</span></div>
+<div class="intro"><h2>Da conversa à oficina</h2><p>Esses usos antecipam possíveis encontros e uma futura área de conteúdo. Os exemplos abaixo são propostas de design.</p></div>
+<div class="work"><div class="pair"><div class="inset" style="background:#101c31;color:#fff"><p class="micro" style="color:#c7d6e7">Estudo · Oficina da comunidade</p><p class="say" style="margin:17px 0 13px">Traga um teste<br>que travou.</p><p>Vamos localizar a etapa que precisa de ajuste.</p><img src="movimento/ajuste.svg" alt="Órbita inclinado em ajuste" class="" width="125" height="125"></div><div class="inset"><p class="micro">Estudo · Aula prática</p><p class="say" style="margin:17px 0 13px">Do formulário<br>à planilha.</p><p>Faça a primeira resposta chegar e conte o que você precisou mudar.</p><img src="movimento/atencao.svg" alt="Órbita atento" class="" width="125" height="125"></div></div><p class="caption">Em um convite de evento confirmado, acrescente data, horário e inscrição. Em uma aula, mostre o resultado que a pessoa poderá testar.</p></div>
+<div class="foot"><span>Aplicações futuras · Conteúdos ilustrativos</span><span>Órbita &nbsp;/&nbsp; 16</span></div>
+</section>
+<section class="plate "><div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="">VibeSociety</span><span>Sistema de assinaturas</span></div><div class="intro"><h2>A marca em cada suporte</h2><p>Use a assinatura horizontal quando houver largura. A vertical organiza capas e peças estreitas. A versão monocromática atende impressão em uma tinta.</p></div><div class="work"><div class="ed-logos"><figure><img src="logo/vibe-lockup-horizontal.svg" alt="Horizontal"><figcaption><b>Horizontal</b><span>Peças largas e assinatura de e-mail.</span></figcaption></figure><figure><img src="logo/vibe-lockup-vertical-on-dark.svg" alt="Vertical sobre escuro"><figcaption><b>Vertical sobre escuro</b><span>Aberturas e capas.</span></figcaption></figure><figure><img src="logo/vibe-lockup-horizontal-mono-dark.svg" alt="Monocromia"><figcaption><b>Monocromia</b><span>Uma tinta sobre papel claro.</span></figcaption></figure><figure><img src="logo/vibe-symbol-mono-light.svg" alt="Símbolo reduzido"><figcaption><b>Símbolo reduzido</b><span>Uma tinta sobre fundo escuro.</span></figcaption></figure></div></div><div class="foot"><span>VibeSociety · Sistema de identidade</span><span>Órbita &nbsp;/&nbsp; 17</span></div></section>
+<section class="plate night"><div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="">VibeSociety</span><span>Publicação e editáveis</span></div><div class="intro"><h2>Uma série para cada canal</h2><p>O carrossel divide uma experiência em três passos. As capas e os banners preservam a assinatura nas respectivas áreas de leitura.</p></div><div class="work"><div class="ed-channels"><figure><img src="social/instagram/carousel-1.png" alt="Isole"><figcaption><b>Isole</b><span>Defina o resultado esperado.</span></figcaption></figure><figure><img src="social/instagram/carousel-2.png" alt="Compare"><figcaption><b>Compare</b><span>Mude uma instrução.</span></figcaption></figure><figure><img src="social/instagram/carousel-3.png" alt="Compartilhe"><figcaption><b>Compartilhe</b><span>Mostre a saída e o ajuste.</span></figcaption></figure></div><p class="caption">O inventário reúne os editáveis dos sete canais, a assinatura de e-mail, a prévia de link e as aplicações para instalação.</p></div><div class="foot"><span>VibeSociety · Sistema de identidade</span><span>Órbita &nbsp;/&nbsp; 18</span></div></section>
+<section class="plate "><div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="">VibeSociety</span><span>Protótipo de produto</span></div><div class="intro"><h2>Dentro da comunidade</h2><p>Um percurso de exemplo liga a entrada ao primeiro projeto, à aula e à oficina. O protótipo permite escolher preferências e registrar um resultado local.</p></div><div class="work"><div class="ed-product"><figure><img src="app/pranchas/inicio.png" alt="Início"><figcaption><b>Início</b><span>Retomar a prática.</span></figcaption></figure><figure><img src="app/pranchas/projeto.png" alt="Projeto"><figcaption><b>Projeto</b><span>Localizar o teste.</span></figcaption></figure><figure><img src="app/pranchas/aula.png" alt="Academy"><figcaption><b>Academy</b><span>Abrir uma prática guiada.</span></figcaption></figure><figure><img src="app/pranchas/oficina.png" alt="Oficina"><figcaption><b>Oficina</b><span>Explorar um encontro.</span></figcaption></figure></div></div><div class="foot"><span>VibeSociety · Sistema de identidade</span><span>Órbita &nbsp;/&nbsp; 19</span></div></section>
+<section class="plate night">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="" class="" >VibeSociety</span><span>Entrega e reprodução</span></div>
+<div class="intro"><h2>Arquivos para continuar</h2><p>A ficha preserva a identidade escolhida. Os mestres de cena, os editáveis e as regras deste guia permitem montar a próxima peça.</p></div>
+<div class="work"><div class="library"><article><h3>Renders e recortes</h3><p>Escolha a pose pelo momento. Use PNG como mestre e WebP no site.</p><code><a href="poses/direcao.json">poses/direcao.json</a><span class="printed-file">poses/direcao.json</span></code></article><article><h3>Símbolo e tipografia</h3><p>Símbolo vigente, espécime da Satoshi e crédito da fonte.</p><code><a href="marca/simbolo-vibesociety.svg">marca/simbolo-vibesociety.svg</a><span class="printed-file">marca/simbolo-vibesociety.svg</span></code></article><article><h3>Guia e direção</h3><p>Edite os capítulos, a prancha e os estilos. O manifesto liga o conteúdo à ficha.</p><code><a href="editorial/livro.html">editorial/livro.html</a><span class="printed-file">editorial/livro.html</span> · <a href="brand.json">brand.json</a><span class="printed-file">brand.json</span></code></article><article><h3>Canais e movimento</h3><p>Abra a composição por canal, ajuste a mensagem e exporte no tamanho indicado.</p><code><a href="aplicacoes/landing.html">aplicacoes/landing.html</a><span class="printed-file">aplicacoes/landing.html</span> · <a href="instagram/post.html">instagram/post.html</a><span class="printed-file">instagram/post.html</span></code></article><article><h3>Avatar e estados</h3><p>O mestre circular vem de perfil/. Os estados desta edição estão em movimento/.</p><code><a href="perfil/orbita-1080.png">perfil/orbita-1080.png</a><span class="printed-file">perfil/orbita-1080.png</span> · <a href="movimento/repouso.svg">movimento/repouso.svg</a><span class="printed-file">movimento/repouso.svg</span></code></article><article><h3>Reprodução</h3><p>Os comandos para recriar peças, PDFs e prévias estão no arquivo de produção.</p><code><a href="editorial/producao.md">editorial/producao.md</a><span class="printed-file">editorial/producao.md</span></code></article></div><p class="pull">Abra entrega.html para navegar pelos 208 itens das nove famílias, consultar o painel de mercado e localizar os editáveis. O mapa arquivo a arquivo está em entrega.json.</p></div>
+<div class="foot"><span>VibeSociety · Órbita · Guia de marca do mascote</span><span>Órbita &nbsp;/&nbsp; 20</span></div>
+</section>
+<section class="plate campaign-ed">
+<div class="folio"><span class="sign"><img src="marca/simbolo-vibesociety.svg" alt="">VibeSociety</span><span>Arte, fotografia e produto</span></div>
+<div class="intro"><h2>O primeiro teste</h2><p>Um endereço de exemplo entrou pelo formulário. Mudar o campo lido de email para email_contato fez a primeira linha chegar à planilha. Três escalas contam essa mudança.</p></div>
+<div class="work"><div class="trio"><figure><img src="primeiro-teste/fotogramas/observar.webp" alt="A grade refletida no visor"><figcaption><b>01 · O visor</b><br>O reflexo da grade coloca a falha dentro do olhar do Órbita.</figcaption></figure><figure><img src="primeiro-teste/fotogramas/ajustar.webp" alt="Dedo no teclado"><figcaption><b>02 · A tecla</b><br>A mão aciona a mudança. A manga e a luz da janela dão continuidade à cena.</figcaption></figure><figure><img src="primeiro-teste/fotogramas/revelar.webp" alt="A bancada e quem fez o teste"><figcaption><b>03 · A pessoa</b><br>O quadro se abre para quem fez o ajuste. Órbita acompanha a descoberta.</figcaption></figure></div><p class="pull">No carrossel, cada corte explica uma etapa. Na bancada, quem lê pode mudar o campo, repetir o teste e devolver o resultado.</p><p class="campaign-links"><a href="primeiro-teste/index.html">Abrir a campanha</a> · <a href="primeiro-teste/repetir.html">Repetir o teste</a> · <a href="primeiro-teste/carrossel/index.html">Abrir o mestre do carrossel</a></p><p class="printed-file">Para abrir a campanha no kit, acesse <code>primeiro-teste/index.html</code>.</p><small>Experimento local com dados de demonstração. Fotografias ilustrativas geradas com IA.</small></div>
+<div class="foot"><span>VibeSociety · Campanha de bancada</span><span>Órbita &nbsp;/&nbsp; 21</span></div></section>
+</main></body></html>
