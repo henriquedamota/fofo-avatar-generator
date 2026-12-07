@@ -22,6 +22,8 @@
     "typecheck": "tsc --noEmit",
     "build": "tsc -p tsconfig.build.json",
     "make": "node scripts/make.ts",
+    "brand:entrega": "python3 skills/build-mascot-brand-kit/scripts/entrega.py",
+    "brand:kit": "node scripts/brand-kit.ts",
     "catalog": "node scripts/check-catalog.ts && node scripts/catalog-doc.ts",
     "gallery": "node scripts/make.ts gallery/*/*.json --out examples/mascots --strict",
     "site": "npm run build && npm run gallery && node scripts/build-site.ts",

@@ -1,0 +1,991 @@
+{
+  "profile": "esh-design-v1",
+  "source": "https://github.com/henriquedamota/esh/tree/2bfc01a9093a8c046037d60f5a3b43155a7c123a/design",
+  "deliverables": [
+    {
+      "slot": "app/android/adaptive-background-432.png",
+      "size": [
+        432,
+        432
+      ]
+    },
+    {
+      "slot": "app/android/adaptive-foreground-432.png",
+      "size": [
+        432,
+        432
+      ]
+    },
+    {
+      "slot": "app/android/ic_launcher-hdpi.png",
+      "size": [
+        72,
+        72
+      ]
+    },
+    {
+      "slot": "app/android/ic_launcher-mdpi.png",
+      "size": [
+        48,
+        48
+      ]
+    },
+    {
+      "slot": "app/android/ic_launcher-xhdpi.png",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "slot": "app/android/ic_launcher-xxhdpi.png",
+      "size": [
+        144,
+        144
+      ]
+    },
+    {
+      "slot": "app/android/ic_launcher-xxxhdpi.png",
+      "size": [
+        192,
+        192
+      ]
+    },
+    {
+      "slot": "app/android/notification-96.png",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "slot": "app/android/play-store-512.png",
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "slot": "app/icon-1024.png",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "slot": "app/icon-flat-1024.png",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "slot": "app/ios/icon-120.png",
+      "size": [
+        120,
+        120
+      ]
+    },
+    {
+      "slot": "app/ios/icon-152.png",
+      "size": [
+        152,
+        152
+      ]
+    },
+    {
+      "slot": "app/ios/icon-167.png",
+      "size": [
+        167,
+        167
+      ]
+    },
+    {
+      "slot": "app/ios/icon-180.png",
+      "size": [
+        180,
+        180
+      ]
+    },
+    {
+      "slot": "app/ios/icon-20.png",
+      "size": [
+        20,
+        20
+      ]
+    },
+    {
+      "slot": "app/ios/icon-29.png",
+      "size": [
+        29,
+        29
+      ]
+    },
+    {
+      "slot": "app/ios/icon-40.png",
+      "size": [
+        40,
+        40
+      ]
+    },
+    {
+      "slot": "app/ios/icon-58.png",
+      "size": [
+        58,
+        58
+      ]
+    },
+    {
+      "slot": "app/ios/icon-60.png",
+      "size": [
+        60,
+        60
+      ]
+    },
+    {
+      "slot": "app/ios/icon-76.png",
+      "size": [
+        76,
+        76
+      ]
+    },
+    {
+      "slot": "app/ios/icon-80.png",
+      "size": [
+        80,
+        80
+      ]
+    },
+    {
+      "slot": "app/ios/icon-87.png",
+      "size": [
+        87,
+        87
+      ]
+    },
+    {
+      "slot": "app/screens/Buttons.dc.html"
+    },
+    {
+      "slot": "app/screens/Cards.dc.html"
+    },
+    {
+      "slot": "app/screens/Colors.dc.html"
+    },
+    {
+      "slot": "app/screens/FlowMap.dc.html"
+    },
+    {
+      "slot": "app/screens/Main.dc.html"
+    },
+    {
+      "slot": "app/screens/Mascot.dc.html"
+    },
+    {
+      "slot": "app/screens/Navigation.dc.html"
+    },
+    {
+      "slot": "app/screens/README.md"
+    },
+    {
+      "slot": "app/screens/ScreenDayDone.dc.html"
+    },
+    {
+      "slot": "app/screens/ScreenDevotional.dc.html"
+    },
+    {
+      "slot": "app/screens/ScreenFeed.dc.html"
+    },
+    {
+      "slot": "app/screens/ScreenHome.dc.html"
+    },
+    {
+      "slot": "app/screens/ScreenMentor.dc.html"
+    },
+    {
+      "slot": "app/screens/ScreenMilestone.dc.html"
+    },
+    {
+      "slot": "app/screens/ScreenNewsReflection.dc.html"
+    },
+    {
+      "slot": "app/screens/ScreenOnboardingReminder.dc.html"
+    },
+    {
+      "slot": "app/screens/ScreenOnboardingTime.dc.html"
+    },
+    {
+      "slot": "app/screens/ScreenPrayer.dc.html"
+    },
+    {
+      "slot": "app/screens/ScreenReading.dc.html"
+    },
+    {
+      "slot": "app/screens/ScreenReminders.dc.html"
+    },
+    {
+      "slot": "app/screens/ScreenReturn.dc.html"
+    },
+    {
+      "slot": "app/screens/ScreenWelcome.dc.html"
+    },
+    {
+      "slot": "app/screens/ScreenYou.dc.html"
+    },
+    {
+      "slot": "app/screens/ShapeMotion.dc.html"
+    },
+    {
+      "slot": "app/screens/Typography.dc.html"
+    },
+    {
+      "slot": "app/screens/canvas.json"
+    },
+    {
+      "slot": "app/screens/design-system.html"
+    },
+    {
+      "slot": "app/screens/index.html"
+    },
+    {
+      "slot": "app/screens/nav.js"
+    },
+    {
+      "slot": "app/screens/support.js"
+    },
+    {
+      "slot": "app/splash-1284x2778.png",
+      "size": [
+        1284,
+        2778
+      ]
+    },
+    {
+      "slot": "brand-book/brand-book.pdf"
+    },
+    {
+      "slot": "brand-book/index.html"
+    },
+    {
+      "slot": "logo/esh-lockup-horizontal-mono-dark.svg"
+    },
+    {
+      "slot": "logo/esh-lockup-horizontal-mono-light.svg"
+    },
+    {
+      "slot": "logo/esh-lockup-horizontal-on-dark.svg"
+    },
+    {
+      "slot": "logo/esh-lockup-horizontal.svg"
+    },
+    {
+      "slot": "logo/esh-lockup-vertical-mono-dark.svg"
+    },
+    {
+      "slot": "logo/esh-lockup-vertical-mono-light.svg"
+    },
+    {
+      "slot": "logo/esh-lockup-vertical-on-dark.svg"
+    },
+    {
+      "slot": "logo/esh-lockup-vertical.svg"
+    },
+    {
+      "slot": "logo/esh-symbol-mono-dark.svg"
+    },
+    {
+      "slot": "logo/esh-symbol-mono-light.svg"
+    },
+    {
+      "slot": "logo/esh-symbol.svg"
+    },
+    {
+      "slot": "logo/esh-wordmark-light.svg"
+    },
+    {
+      "slot": "logo/esh-wordmark-mono-dark.svg"
+    },
+    {
+      "slot": "logo/esh-wordmark-mono-light.svg"
+    },
+    {
+      "slot": "logo/esh-wordmark.svg"
+    },
+    {
+      "slot": "logo/png/esh-lockup-horizontal-1800.png",
+      "width": 1800
+    },
+    {
+      "slot": "logo/png/esh-lockup-horizontal-600.png",
+      "width": 600
+    },
+    {
+      "slot": "logo/png/esh-lockup-horizontal-mono-dark-1800.png",
+      "width": 1800
+    },
+    {
+      "slot": "logo/png/esh-lockup-horizontal-mono-dark-600.png",
+      "width": 600
+    },
+    {
+      "slot": "logo/png/esh-lockup-horizontal-mono-light-1800.png",
+      "width": 1800
+    },
+    {
+      "slot": "logo/png/esh-lockup-horizontal-mono-light-600.png",
+      "width": 600
+    },
+    {
+      "slot": "logo/png/esh-lockup-horizontal-on-dark-1800.png",
+      "width": 1800
+    },
+    {
+      "slot": "logo/png/esh-lockup-horizontal-on-dark-600.png",
+      "width": 600
+    },
+    {
+      "slot": "logo/png/esh-lockup-vertical-1800.png",
+      "width": 1800
+    },
+    {
+      "slot": "logo/png/esh-lockup-vertical-600.png",
+      "width": 600
+    },
+    {
+      "slot": "logo/png/esh-lockup-vertical-mono-dark-1800.png",
+      "width": 1800
+    },
+    {
+      "slot": "logo/png/esh-lockup-vertical-mono-dark-600.png",
+      "width": 600
+    },
+    {
+      "slot": "logo/png/esh-lockup-vertical-mono-light-1800.png",
+      "width": 1800
+    },
+    {
+      "slot": "logo/png/esh-lockup-vertical-mono-light-600.png",
+      "width": 600
+    },
+    {
+      "slot": "logo/png/esh-lockup-vertical-on-dark-1800.png",
+      "width": 1800
+    },
+    {
+      "slot": "logo/png/esh-lockup-vertical-on-dark-600.png",
+      "width": 600
+    },
+    {
+      "slot": "logo/png/esh-symbol-1024.png",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "slot": "logo/png/esh-symbol-256.png",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "slot": "logo/png/esh-symbol-64.png",
+      "size": [
+        64,
+        64
+      ]
+    },
+    {
+      "slot": "logo/png/esh-symbol-mono-dark-1024.png",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "slot": "logo/png/esh-symbol-mono-dark-256.png",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "slot": "logo/png/esh-symbol-mono-dark-64.png",
+      "size": [
+        64,
+        64
+      ]
+    },
+    {
+      "slot": "logo/png/esh-symbol-mono-light-1024.png",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "slot": "logo/png/esh-symbol-mono-light-256.png",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "slot": "logo/png/esh-symbol-mono-light-64.png",
+      "size": [
+        64,
+        64
+      ]
+    },
+    {
+      "slot": "logo/png/esh-wordmark-1800.png",
+      "width": 1800
+    },
+    {
+      "slot": "logo/png/esh-wordmark-600.png",
+      "width": 600
+    },
+    {
+      "slot": "logo/png/esh-wordmark-light-1800.png",
+      "width": 1800
+    },
+    {
+      "slot": "logo/png/esh-wordmark-light-600.png",
+      "width": 600
+    },
+    {
+      "slot": "logo/png/esh-wordmark-mono-dark-1800.png",
+      "width": 1800
+    },
+    {
+      "slot": "logo/png/esh-wordmark-mono-dark-600.png",
+      "width": 600
+    },
+    {
+      "slot": "logo/png/esh-wordmark-mono-light-1800.png",
+      "width": 1800
+    },
+    {
+      "slot": "logo/png/esh-wordmark-mono-light-600.png",
+      "width": 600
+    },
+    {
+      "slot": "market-panel/index.html"
+    },
+    {
+      "slot": "mascot/animated/celebrate.svg"
+    },
+    {
+      "slot": "mascot/animated/happy.svg"
+    },
+    {
+      "slot": "mascot/animated/idle.svg"
+    },
+    {
+      "slot": "mascot/animated/preview.svg"
+    },
+    {
+      "slot": "mascot/animated/think.svg"
+    },
+    {
+      "slot": "mascot/animated/wave.svg"
+    },
+    {
+      "slot": "mascot/poses.json"
+    },
+    {
+      "slot": "mascot/prompt.txt"
+    },
+    {
+      "slot": "mascot/reference/esh-reference.png",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/celebrating.png",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/celebrating.webp",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/comforting.png",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/comforting.webp",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/heart.png",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/heart.webp",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/hero.png",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/hero.webp",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/lamp-up.png",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/lamp-up.webp",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/phone.png",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/phone.webp",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/praying.png",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/praying.webp",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/presenting.png",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/presenting.webp",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/reading.png",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/reading.webp",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/sleeping.png",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/sleeping.webp",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/thinking.png",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/thinking.webp",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/wave.png",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/renders/wave.webp",
+      "minimumSide": 768
+    },
+    {
+      "slot": "mascot/spec.json"
+    },
+    {
+      "slot": "mascot/stickers/esh-celebrating.webp",
+      "size": [
+        512,
+        512
+      ],
+      "transparent": true
+    },
+    {
+      "slot": "mascot/stickers/esh-comforting.webp",
+      "size": [
+        512,
+        512
+      ],
+      "transparent": true
+    },
+    {
+      "slot": "mascot/stickers/esh-heart.webp",
+      "size": [
+        512,
+        512
+      ],
+      "transparent": true
+    },
+    {
+      "slot": "mascot/stickers/esh-hero.webp",
+      "size": [
+        512,
+        512
+      ],
+      "transparent": true
+    },
+    {
+      "slot": "mascot/stickers/esh-lamp-up.webp",
+      "size": [
+        512,
+        512
+      ],
+      "transparent": true
+    },
+    {
+      "slot": "mascot/stickers/esh-phone.webp",
+      "size": [
+        512,
+        512
+      ],
+      "transparent": true
+    },
+    {
+      "slot": "mascot/stickers/esh-praying.webp",
+      "size": [
+        512,
+        512
+      ],
+      "transparent": true
+    },
+    {
+      "slot": "mascot/stickers/esh-presenting.webp",
+      "size": [
+        512,
+        512
+      ],
+      "transparent": true
+    },
+    {
+      "slot": "mascot/stickers/esh-reading.webp",
+      "size": [
+        512,
+        512
+      ],
+      "transparent": true
+    },
+    {
+      "slot": "mascot/stickers/esh-sleeping.webp",
+      "size": [
+        512,
+        512
+      ],
+      "transparent": true
+    },
+    {
+      "slot": "mascot/stickers/esh-thinking.webp",
+      "size": [
+        512,
+        512
+      ],
+      "transparent": true
+    },
+    {
+      "slot": "mascot/stickers/esh-wave.webp",
+      "size": [
+        512,
+        512
+      ],
+      "transparent": true
+    },
+    {
+      "slot": "mascot/stickers/tray-icon.png",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "slot": "moodboard/index.html"
+    },
+    {
+      "slot": "social/email/signature.png",
+      "size": [
+        600,
+        150
+      ]
+    },
+    {
+      "slot": "social/facebook/cover.png",
+      "size": [
+        1640,
+        624
+      ]
+    },
+    {
+      "slot": "social/instagram/avatar.png",
+      "size": [
+        1080,
+        1080
+      ]
+    },
+    {
+      "slot": "social/instagram/carousel-1.png",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "slot": "social/instagram/carousel-2.png",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "slot": "social/instagram/carousel-3.png",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "slot": "social/instagram/highlight-leitura.png",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "slot": "social/instagram/highlight-novidades.png",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "slot": "social/instagram/highlight-oracao.png",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "slot": "social/instagram/highlight-versiculo.png",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "slot": "social/instagram/portrait-reading.png",
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "slot": "social/instagram/post-verse.png",
+      "size": [
+        1080,
+        1080
+      ]
+    },
+    {
+      "slot": "social/instagram/post-welcome.png",
+      "size": [
+        1080,
+        1080
+      ]
+    },
+    {
+      "slot": "social/instagram/story-verse.png",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "slot": "social/instagram/story-welcome.png",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "slot": "social/linkedin/banner.png",
+      "size": [
+        1584,
+        396
+      ]
+    },
+    {
+      "slot": "social/whatsapp/profile.png",
+      "size": [
+        640,
+        640
+      ]
+    },
+    {
+      "slot": "social/x/header.png",
+      "size": [
+        1500,
+        500
+      ]
+    },
+    {
+      "slot": "social/youtube/avatar.png",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "slot": "social/youtube/banner.png",
+      "size": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "slot": "templates/app-icon-flat.html"
+    },
+    {
+      "slot": "templates/app-icon.html"
+    },
+    {
+      "slot": "templates/app-splash.html"
+    },
+    {
+      "slot": "templates/email-signature.html"
+    },
+    {
+      "slot": "templates/fb-cover.html"
+    },
+    {
+      "slot": "templates/ig-avatar.html"
+    },
+    {
+      "slot": "templates/ig-carousel-1.html"
+    },
+    {
+      "slot": "templates/ig-carousel-2.html"
+    },
+    {
+      "slot": "templates/ig-carousel-3.html"
+    },
+    {
+      "slot": "templates/ig-highlight-leitura.html"
+    },
+    {
+      "slot": "templates/ig-highlight-novidades.html"
+    },
+    {
+      "slot": "templates/ig-highlight-oracao.html"
+    },
+    {
+      "slot": "templates/ig-highlight-versiculo.html"
+    },
+    {
+      "slot": "templates/ig-portrait-reading.html"
+    },
+    {
+      "slot": "templates/ig-post-verse.html"
+    },
+    {
+      "slot": "templates/ig-post-welcome.html"
+    },
+    {
+      "slot": "templates/ig-story-verse.html"
+    },
+    {
+      "slot": "templates/ig-story-welcome.html"
+    },
+    {
+      "slot": "templates/li-banner.html"
+    },
+    {
+      "slot": "templates/og-image.html"
+    },
+    {
+      "slot": "templates/wa-profile.html"
+    },
+    {
+      "slot": "templates/x-header.html"
+    },
+    {
+      "slot": "templates/yt-avatar.html"
+    },
+    {
+      "slot": "templates/yt-banner.html"
+    },
+    {
+      "slot": "web/apple-touch-icon.png",
+      "size": [
+        180,
+        180
+      ]
+    },
+    {
+      "slot": "web/favicon-16.png",
+      "size": [
+        16,
+        16
+      ]
+    },
+    {
+      "slot": "web/favicon-32.png",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "slot": "web/favicon-48.png",
+      "size": [
+        48,
+        48
+      ]
+    },
+    {
+      "slot": "web/favicon.ico",
+      "size": [
+        48,
+        48
+      ]
+    },
+    {
+      "slot": "web/favicon.svg"
+    },
+    {
+      "slot": "web/icon-192.png",
+      "size": [
+        192,
+        192
+      ]
+    },
+    {
+      "slot": "web/icon-512.png",
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "slot": "web/icon-maskable-512.png",
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "slot": "web/og-image.png",
+      "size": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slot": "web/site.webmanifest"
+    }
+  ]
+}

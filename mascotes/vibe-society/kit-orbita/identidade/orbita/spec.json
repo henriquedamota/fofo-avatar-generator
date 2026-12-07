@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "id": "orbita",
+  "name": "Órbita",
+  "brief": "A spherical guide in matte cobalt blue with one tilted saturated tangerine orange gimbal ring and a single luminous index pin matching the two steady eyes; precise, enigmatic and quietly finding its bearing.",
+  "subject": {
+    "kind": "planet"
+  },
+  "material": "metal",
+  "colors": {
+    "body": "#0869f5",
+    "accent": "#ff8438"
+  },
+  "face": {
+    "style": "visor",
+    "panel": "#14243b",
+    "eyes": "pixel",
+    "mouth": "none",
+    "blush": false
+  },
+  "limbs": "none",
+  "pose": "rest",
+  "scene": {
+    "background": "#101c31",
+    "glow": "#fff1c6"
+  }
+}

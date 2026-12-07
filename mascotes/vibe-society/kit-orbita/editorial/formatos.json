@@ -1,0 +1,146 @@
+[
+  {
+    "source": "templates/ig-post-welcome.html",
+    "output": "social/instagram/post-welcome.png",
+    "width": 1080,
+    "height": 1080
+  },
+  {
+    "source": "templates/ig-post-teste.html",
+    "output": "social/instagram/post-teste.png",
+    "width": 1080,
+    "height": 1080
+  },
+  {
+    "source": "templates/ig-portrait-projeto.html",
+    "output": "social/instagram/portrait-projeto.png",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "source": "templates/ig-carousel-1.html",
+    "output": "social/instagram/carousel-1.png",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "source": "templates/ig-carousel-2.html",
+    "output": "social/instagram/carousel-2.png",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "source": "templates/ig-carousel-3.html",
+    "output": "social/instagram/carousel-3.png",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "source": "templates/ig-story-welcome.html",
+    "output": "social/instagram/story-welcome.png",
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "source": "templates/ig-story-ajuste.html",
+    "output": "social/instagram/story-ajuste.png",
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "source": "templates/ig-highlight-projetos.html",
+    "output": "social/instagram/highlight-projetos.png",
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "source": "templates/ig-highlight-oficinas.html",
+    "output": "social/instagram/highlight-oficinas.png",
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "source": "templates/ig-highlight-aulas.html",
+    "output": "social/instagram/highlight-aulas.png",
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "source": "templates/ig-highlight-novidades.html",
+    "output": "social/instagram/highlight-novidades.png",
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "source": "templates/ig-avatar.html",
+    "output": "social/instagram/avatar.png",
+    "width": 1080,
+    "height": 1080
+  },
+  {
+    "source": "templates/yt-avatar.html",
+    "output": "social/youtube/avatar.png",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "templates/wa-profile.html",
+    "output": "social/whatsapp/profile.png",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "source": "templates/yt-banner.html",
+    "output": "social/youtube/banner.png",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "source": "templates/li-banner.html",
+    "output": "social/linkedin/banner.png",
+    "width": 1584,
+    "height": 396
+  },
+  {
+    "source": "templates/x-header.html",
+    "output": "social/x/header.png",
+    "width": 1500,
+    "height": 500
+  },
+  {
+    "source": "templates/fb-cover.html",
+    "output": "social/facebook/cover.png",
+    "width": 1640,
+    "height": 624
+  },
+  {
+    "source": "templates/og-image.html",
+    "output": "web/og-image.png",
+    "width": 1200,
+    "height": 630
+  },
+  {
+    "source": "templates/email-signature.html",
+    "output": "social/email/signature.png",
+    "width": 600,
+    "height": 150
+  },
+  {
+    "source": "templates/app-icon.html",
+    "output": "app/icon-1024.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "templates/app-icon-flat.html",
+    "output": "app/icon-flat-1024.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "templates/app-splash.html",
+    "output": "app/splash-1284x2778.png",
+    "width": 1284,
+    "height": 2778
+  }
+]

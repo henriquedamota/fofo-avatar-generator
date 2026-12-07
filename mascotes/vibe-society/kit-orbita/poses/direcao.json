@@ -1,0 +1,90 @@
+{
+  "referencia": "../identidade/orbita/render.png",
+  "direcao": "Edit the attached reference to photograph the SAME exact Órbita mascot for a professional Brazilian AI makers community's brand book. Square 1:1 editorial still, one scene not sheet. Preserve the spherical proportions, satin brushed cobalt-blue metal shell, two seam patches, broad glossy dark-navy wraparound glass visor, exactly two small creamy rounded-square eyes, exactly ONE rigid mandarin-orange gimbal ring with slim rectangular cross section and ONE cream index lamp embedded on it. Single ring comes across the foreground then disappears behind the shell, signature slopes up from left to right. No eyebrows, cheeks, mouth, hands, feet, antenna, extra rings, logos, symbols or lettering. The changes in body orientation, hover, eye focus, camera position and staging must express the action, while clearly belonging to the same industrial-design object. Do not reproduce a neutral frontal portrait. Keep the full ring and shell within the frame with at least 9% free margin. ",
+  "cenas": [
+    {
+      "id": "receber",
+      "gesto": "Receber quem chega",
+      "arquivo": "receber.png",
+      "web": "receber.webp",
+      "prompt": "Welcome / encounter. An outgoing attentive midair bow, full body tilted 16 degrees as if making eye contact with someone just entering from camera left, eyes looking toward the entering person, front three-quarter view. A horizontal seam of powder-blue studio floor meets a pale cool grey cyclorama. A long soft directional shadow emphasizes the hover. Elegant morning light. No props; silhouette completely visible. Off-center to right, include breathing room. Warm, curious, still enigmatic."
+    },
+    {
+      "id": "examinar",
+      "gesto": "Examinar o primeiro projeto",
+      "arquivo": "examinar.png",
+      "web": "examinar.webp",
+      "prompt": "Looking closely at a member's first prototype. Hero image for a design publication. Full Órbita leans forward with a very clear downward gaze, three-quarter view from the side facing LEFT, looking at ONE small palm-sized translucent frosted-glass square prototype tile balanced upright on a low work surface, tile contains a single cobalt geometric block, at bottom left. Órbita is much larger and hovering right of tile. Its visor and eyes pitch down at the tile. The two rounded-square eyes are visible in perspective. Dramatic tightly controlled dark navy workshop set, raking soft light on cobalt brushed metal; own shadow below, atmospheric and intimate. Full ring visible. Flawless product photography."
+    },
+    {
+      "id": "ajustar",
+      "gesto": "Ajustar um teste",
+      "arquivo": "ajustar.png",
+      "web": "ajustar.webp",
+      "prompt": "Trying again / fine adjustment. Strong and distinct sidebank: the entire orbital robot is banked at a steep angle, carefully aligning the cream marker on its orange ring to the notch in a small matte aluminium calibration gauge sitting below on the right of the frame. Unmistakably different from a front portrait: view from slightly above, its visor is turned RIGHT, two cream square eyes in three-quarter profile study the narrow gap. Orange ring with single light still fully visible. Cool light-grey seamless tabletop/light backdrop, soft directional contact shadows, tactile brushed cobalt, single hard highlight on calibration gauge. Human-scaled industrial design photography."
+    },
+    {
+      "id": "celebrar",
+      "gesto": "Celebrar o resultado",
+      "arquivo": "celebrar.png",
+      "web": "celebrar.webp",
+      "prompt": "The instant a first prototype works. Buoyant upward leap from a navy plinth: the character is hovering high above the table, full body at upper center rolled slightly with the nose looking up, dynamic rising diagonal of orange ring, soft separated elliptical shadow far below on deep navy stage. Its two cream squarish eyes brighten and catch light; a handful of tiny physical orange paper squares lift off the plinth at the edges, no neon trails, no additional glowing spots. Low camera view, large clean space below. Heroic, restrained celebration. Accent rim light. See both eyes and the single index pin. No text."
+    },
+    {
+      "id": "escutar",
+      "gesto": "Escutar",
+      "arquivo": "escutar.png",
+      "web": "escutar.webp",
+      "prompt": "Edit the supplied exact mascot. Compose ONE separate, clean studio product illustration, full body and compact prop grouped, isolated on true transparent alpha, no environment, no lettering, no frame, no extra robots. Preserve the brushed cobalt-blue sphere, deep navy wraparound visor, two cream rounded pixel eyes, single mandarin ring with rectangular section and one cream indicator, no limbs or mouth. Keep full silhouette in frame with generous margin. No radial glows. Polished art direction for the Portuguese AI maker community VibeSociety. Action: Lean forward with head cocked as if listening intently to a small orange soundwave tuning fork standing beside it, visor facing left."
+    },
+    {
+      "id": "conectar",
+      "gesto": "Conectar",
+      "arquivo": "conectar.png",
+      "web": "conectar.webp",
+      "prompt": "Edit the supplied exact mascot. Compose ONE separate, clean studio product illustration, full body and compact prop grouped, isolated on true transparent alpha, no environment, no lettering, no frame, no extra robots. Preserve the brushed cobalt-blue sphere, deep navy wraparound visor, two cream rounded pixel eyes, single mandarin ring with rectangular section and one cream indicator, no limbs or mouth. Keep full silhouette in frame with generous margin. No radial glows. Polished art direction for the Portuguese AI maker community VibeSociety. Action: Bank gently guiding two separate magnetic blue and orange connector ends into alignment below its gaze, a visible gap."
+    },
+    {
+      "id": "mapear",
+      "gesto": "Mapear",
+      "arquivo": "mapear.png",
+      "web": "mapear.webp",
+      "prompt": "Edit the supplied exact mascot. Compose ONE separate, clean studio product illustration, full body and compact prop grouped, isolated on true transparent alpha, no environment, no lettering, no frame, no extra robots. Preserve the brushed cobalt-blue sphere, deep navy wraparound visor, two cream rounded pixel eyes, single mandarin ring with rectangular section and one cream indicator, no limbs or mouth. Keep full silhouette in frame with generous margin. No radial glows. Polished art direction for the Portuguese AI maker community VibeSociety. Action: Look downward from above at a flat compact small white physical map tile with a simple branching cobalt trace and orange destination dot."
+    },
+    {
+      "id": "comparar",
+      "gesto": "Comparar",
+      "arquivo": "comparar.png",
+      "web": "comparar.webp",
+      "prompt": "Edit the supplied exact mascot. Compose ONE separate, clean studio product illustration, full body and compact prop grouped, isolated on true transparent alpha, no environment, no lettering, no frame, no extra robots. Preserve the brushed cobalt-blue sphere, deep navy wraparound visor, two cream rounded pixel eyes, single mandarin ring with rectangular section and one cream indicator, no limbs or mouth. Keep full silhouette in frame with generous margin. No radial glows. Polished art direction for the Portuguese AI maker community VibeSociety. Action: Tilt side-on between two small translucent prototype samples, a cube and a cylinder. Eyes attending to the shorter sample."
+    },
+    {
+      "id": "compartilhar",
+      "gesto": "Compartilhar",
+      "arquivo": "compartilhar.png",
+      "web": "compartilhar.webp",
+      "prompt": "Edit the supplied exact mascot. Compose ONE separate, clean studio product illustration, full body and compact prop grouped, isolated on true transparent alpha, no environment, no lettering, no frame, no extra robots. Preserve the brushed cobalt-blue sphere, deep navy wraparound visor, two cream rounded pixel eyes, single mandarin ring with rectangular section and one cream indicator, no limbs or mouth. Keep full silhouette in frame with generous margin. No radial glows. Polished art direction for the Portuguese AI maker community VibeSociety. Action: Edit the approved mascot reference into a single new isolated transparent editorial cutout, square canvas. One single exact blue spherical robot with its single orange ring, one cream index light and two cream eyes in the navy visor. Pose for sharing a result: tilt the helmet and look toward a miniature abstract BRIDGE prototype at its side, a straight blue beam laid across TWO ORANGE CUBES like a small model of an architectural bridge. The three geometric blocks have plain surfaces, no face, no rings and no curves. One character. No text, shadows or background. Whole body and bridge fully inside frame. No hands."
+    },
+    {
+      "id": "pausar",
+      "gesto": "Pausar",
+      "arquivo": "pausar.png",
+      "web": "pausar.webp",
+      "prompt": "Edit the supplied exact mascot. Compose ONE separate, clean studio product illustration, full body and compact prop grouped, isolated on true transparent alpha, no environment, no lettering, no frame, no extra robots. Preserve the brushed cobalt-blue sphere, deep navy wraparound visor, two cream rounded pixel eyes, single mandarin ring with rectangular section and one cream indicator, no limbs or mouth. Keep full silhouette in frame with generous margin. No radial glows. Polished art direction for the Portuguese AI maker community VibeSociety. Action: Rest on a small crescent navy cradle, eyes softened to two dim narrow rounded cream rectangles and ring settled; peaceful, composed."
+    },
+    {
+      "id": "retomar",
+      "gesto": "Retomar",
+      "arquivo": "retomar.png",
+      "web": "retomar.webp",
+      "prompt": "Edit the supplied exact mascot. Compose ONE separate, clean studio product illustration, full body and compact prop grouped, isolated on true transparent alpha, no environment, no lettering, no frame, no extra robots. Preserve the brushed cobalt-blue sphere, deep navy wraparound visor, two cream rounded pixel eyes, single mandarin ring with rectangular section and one cream indicator, no limbs or mouth. Keep full silhouette in frame with generous margin. No radial glows. Polished art direction for the Portuguese AI maker community VibeSociety. Action: Lift clear of a small blue docking station, looking up and out, ring angled as the robot departs the dock."
+    },
+    {
+      "id": "orientar",
+      "gesto": "Orientar",
+      "arquivo": "orientar.png",
+      "web": "orientar.webp",
+      "prompt": "Edit the supplied exact mascot. Compose ONE separate, clean studio product illustration, full body and compact prop grouped, isolated on true transparent alpha, no environment, no lettering, no frame, no extra robots. Preserve the brushed cobalt-blue sphere, deep navy wraparound visor, two cream rounded pixel eyes, single mandarin ring with rectangular section and one cream indicator, no limbs or mouth. Keep full silhouette in frame with generous margin. No radial glows. Polished art direction for the Portuguese AI maker community VibeSociety. Action: Look far to its right, leaning forward alongside a small physical mandarin directional arrow sign on a single stump pointing ahead."
+    }
+  ]
+}
